@@ -1,0 +1,40 @@
+ARC v1 LIVE NITRO LATENCY BENCHMARK
+========================================================================
+Trials/config: 100
+Warmup/config: 10
+
+Running 1KiB (1024 bytes)...
+  total mean:   0.7795 ms
+  median:       0.7431 ms
+  p95 / p99:    0.8026 / 1.0542 ms
+  grant issue:  0.0554 ms
+  vsock+Nitro:  0.5514 ms
+  verify+rehyd: 0.1556 ms
+
+Running 4KiB (4096 bytes)...
+  total mean:   0.8468 ms
+  median:       0.7833 ms
+  p95 / p99:    0.8484 / 1.0428 ms
+  grant issue:  0.0550 ms
+  vsock+Nitro:  0.6149 ms
+  verify+rehyd: 0.1570 ms
+
+Running 16KiB (16384 bytes)...
+  total mean:   1.0184 ms
+  median:       0.9826 ms
+  p95 / p99:    1.1587 / 1.2373 ms
+  grant issue:  0.0556 ms
+  vsock+Nitro:  0.7611 ms
+  verify+rehyd: 0.1712 ms
+
+Running 64KiB (65536 bytes)...
+  total mean:   1.8622 ms
+  median:       1.7996 ms
+  p95 / p99:    1.9364 / 2.0806 ms
+  grant issue:  0.0561 ms
+  vsock+Nitro:  1.5079 ms
+  verify+rehyd: 0.2248 ms
+
+========================================================================
+Raw: /home/ec2-user/ztds-arc-live/benchmarks/tdsc_arc/nitro/performance/c6i/arc_v1_live_latency_raw.csv
+Summary: /home/ec2-user/ztds-arc-live/benchmarks/tdsc_arc/nitro/performance/c6i/arc_v1_live_latency_summary.csv

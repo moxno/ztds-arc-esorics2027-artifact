@@ -1,0 +1,8 @@
+baseline,llm_model,documents,classification_agreement,qa_pre_restore_token_f1,qa_post_restore_token_f1,qa_post_restore_exact_match,summarization_rouge1,summarization_rouge2,summarization_rougeL,entity_restoration_rate,return_path_security
+no_protection,gemini-2.5-flash-lite,30,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Irreversible / None
+casper_default,gemini-2.5-flash-lite,30,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Irreversible / None
+casper_ner_pseudo,gemini-2.5-flash-lite,30,0.9,0.6187,0.8772,0.6667,0.7866,0.7806,0.7866,0.977,Unattested Local Map
+has_label,gemini-2.5-flash-lite,30,0.6667,0.752,0.752,0.0,0.5446,0.4401,0.5446,0.5862,Irreversible / None
+fixed_redaction,gemini-2.5-flash-lite,30,1.0,0.8916,0.8916,0.0,0.7456,0.6836,0.7456,0.454,Irreversible / None
+presidio_full,gemini-2.5-flash-lite,30,0.9333,0.6502,0.6502,0.0,0.4709,0.3764,0.4709,0.2471,Irreversible / None
+ztds_arc,gemini-2.5-flash-lite,30,1.0,0.588,1.0,1.0,0.8848,0.8813,0.8848,1.0,ARC P7-P8 Attested

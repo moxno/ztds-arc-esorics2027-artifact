@@ -1,0 +1,50 @@
+MATCHED LIVE NITRO THROUGHPUT: BASELINE vs ARC
+====================================================================================
+Repeats/config: 3
+Warmup: 1.0 s
+Measured window: 10.0 s
+Same EIF / same vsock / same deterministic workload
+
+=== 1KiB (1024 bytes) ===
+repeat 1 baseline | 2977.7 ops/s | 29778 ops | mean 0.3342 ms | p95 0.3633 ms
+repeat 1 arc      | 1179.5 ops/s | 11798 ops | mean 0.8432 ms | p95 0.8867 ms
+repeat 2 arc      | 1177.6 ops/s | 11776 ops | mean 0.8446 ms | p95 0.8887 ms
+repeat 2 baseline | 2986.3 ops/s | 29863 ops | mean 0.3333 ms | p95 0.3605 ms
+repeat 3 baseline | 2953.5 ops/s | 29535 ops | mean 0.3371 ms | p95 0.3645 ms
+repeat 3 arc      | 1174.0 ops/s | 11741 ops | mean 0.8471 ms | p95 0.8899 ms
+
+=== 4KiB (4096 bytes) ===
+repeat 1 baseline | 2626.6 ops/s | 26266 ops | mean 0.3791 ms | p95 0.4057 ms
+repeat 1 arc      | 1082.3 ops/s | 10823 ops | mean 0.9194 ms | p95 0.9475 ms
+repeat 2 arc      | 1098.0 ops/s | 10980 ops | mean 0.9061 ms | p95 0.9372 ms
+repeat 2 baseline | 2620.4 ops/s | 26204 ops | mean 0.3801 ms | p95 0.4052 ms
+repeat 3 baseline | 2612.3 ops/s | 26124 ops | mean 0.3812 ms | p95 0.4101 ms
+repeat 3 arc      | 1100.8 ops/s | 11009 ops | mean 0.9037 ms | p95 0.9347 ms
+
+=== 16KiB (16384 bytes) ===
+repeat 1 baseline | 1875.6 ops/s | 18757 ops | mean 0.5316 ms | p95 0.5684 ms
+repeat 1 arc      | 943.6 ops/s | 9437 ops | mean 1.0550 ms | p95 1.1185 ms
+repeat 2 arc      | 942.4 ops/s | 9424 ops | mean 1.0563 ms | p95 1.1254 ms
+repeat 2 baseline | 1798.8 ops/s | 17989 ops | mean 0.5543 ms | p95 0.6015 ms
+repeat 3 baseline | 1804.4 ops/s | 18045 ops | mean 0.5526 ms | p95 0.5965 ms
+repeat 3 arc      | 951.8 ops/s | 9519 ops | mean 1.0458 ms | p95 1.1044 ms
+
+=== 64KiB (65536 bytes) ===
+repeat 1 baseline | 899.4 ops/s | 8994 ops | mean 1.1101 ms | p95 1.2176 ms
+repeat 1 arc      | 558.5 ops/s | 5586 ops | mean 1.7853 ms | p95 1.8944 ms
+repeat 2 arc      | 562.0 ops/s | 5620 ops | mean 1.7743 ms | p95 1.8824 ms
+repeat 2 baseline | 897.0 ops/s | 8971 ops | mean 1.1130 ms | p95 1.2202 ms
+repeat 3 baseline | 899.5 ops/s | 8999 ops | mean 1.1100 ms | p95 1.2130 ms
+repeat 3 arc      | 561.8 ops/s | 5618 ops | mean 1.7749 ms | p95 1.8721 ms
+
+====================================================================================
+MATCHED THROUGHPUT SUMMARY
+====================================================================================
+1KiB  | baseline   2972.5 ops/s | ARC   1177.0 ops/s | reduction  60.40% | +0.5101 ms
+4KiB  | baseline   2619.8 ops/s | ARC   1093.7 ops/s | reduction  58.25% | +0.5296 ms
+16KiB | baseline   1826.3 ops/s | ARC    945.9 ops/s | reduction  48.20% | +0.5062 ms
+64KiB | baseline    898.6 ops/s | ARC    560.8 ops/s | reduction  37.60% | +0.6671 ms
+
+Windows: /home/ec2-user/ztds-arc-amd/benchmarks/tdsc_arc/nitro/performance/c6i_matched_throughput/arc_v1_matched_throughput_windows.csv
+Raw: /home/ec2-user/ztds-arc-amd/benchmarks/tdsc_arc/nitro/performance/c6i_matched_throughput/arc_v1_matched_throughput_raw.csv
+Summary: /home/ec2-user/ztds-arc-amd/benchmarks/tdsc_arc/nitro/performance/c6i_matched_throughput/arc_v1_matched_throughput_summary.csv

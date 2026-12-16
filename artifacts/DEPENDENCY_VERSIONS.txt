@@ -1,0 +1,19 @@
+# ZTDS+ARC ESORICS 2027 Winter — Exact Verification & Build Dependencies
+# Generated UTC: 2026-12-10T13:25:00Z
+# Host: macOS-27.2.1-arm64 (Darwin arm64)
+
+## Formal Verification & Document Toolchain
+- ProVerif: 2.05 (compiled natively from https://proverif.inria.fr/proverif2.05.tar.gz, SHA-256: 4871f53c32ab4a04669a060c4886ba5d9080496963fb980a9a62d2c429ceabc4)
+- OCaml / opam: OCaml 4.14.2, opam 2.6.1, ocamlfind 1.9.8
+- Python (uv-managed verification runtime): Python 3.12.14 (cpython-3.12.14-macos-aarch64-none)
+- TeX Engine: tectonic (stock Springer llncs.cls, splncs04)
+- PDF Inspection: pypdf
+
+## Python Verification & Benchmark Packages (Live Verified)
+- z3-solver (SMT verification in formal_verification/verify_ztds_arc_z3.py)
+- cryptography==50.0.2 (Ed25519 signing/verification in testbed/arc/)
+- cbor2==6.1.5 (Canonical CBOR encoding in testbed/arc/)
+- pytest==9.2.0 (Unit & SOTA baseline regression runner)
+- spacy==3.8.16 with en-core-web-sm==3.8.0 (local NER passes in ZTDS-Hybrid and baseline adapters) and en-core-web-trf==3.8.0 (reference SOTA benchmark run environment in benchmarks/tdsc_sota/baselines/ztds_arc_environment.txt)
+- presidio-analyzer / presidio-anonymizer (Presidio-Full comparison baseline)
+- phonenumbers / numpy / pydantic (transitive NER/Presidio runtime deps)

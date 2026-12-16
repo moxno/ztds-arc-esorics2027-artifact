@@ -1,0 +1,141 @@
+(* ========================================================================= *)
+(* Formal Symbolic Model of ZTDS+ARC Protocol (Propositions P5-P8 & Map Isol) *)
+(* File: formal_verification/ztds_arc.pv                                     *)
+(* Usage: proverif formal_verification/ztds_arc.pv                           *)
+(* ========================================================================= *)
+
+free net : channel.          (* Untrusted network N & Gateway G *)
+free internal_nsm : channel [private]. (* Parent-to-Nitro vsock / NSM *)
+
+type pkey.
+type skey.
+type pcr.
+type digest.
+type rid_t.
+type gid_t.
+type policy_t.
+
+(* Asymmetric signatures & cryptographic hash *)
+fun pk(skey): pkey.
+fun sign(bitstring, skey): bitstring.
+reduc forall m: bitstring, k: skey; verify(sign(m, k), pk(k)) = m.
+reduc forall m: bitstring, k: skey; getmess(sign(m, k)) = m.
+
+fun H(bitstring): digest.
+
+(* Hardware PCRs & Policy Identifiers *)
+const PCR_APPROVED : pcr.
+const PCR_ROGUE    : pcr.
+const SITE_1       : bitstring.
+const SITE_2       : bitstring.
+const POL_V2       : policy_t.
+const SEQ_0        : bitstring.
+
+(* Client-local volatile secret mapping placeholder & secrets *)
+free local_map_secret : bitstring [private].
+
+(* Events for correspondence properties P5-P8 *)
+event EnclaveAttested(pkey, pcr, bitstring).
+event DispatchAuthorized(rid_t, gid_t, digest, pkey, bitstring, policy_t).
+event EnclaveSignedResp(bitstring, rid_t, gid_t, digest, pkey).
+event RehydrateAccepted(bitstring, rid_t, gid_t, digest, pkey, bitstring, policy_t).
+event MapDereferenced(rid_t, gid_t, digest, pkey, bitstring, policy_t, bitstring).
+
+(* Security Queries *)
+
+(* 1. Local Session Mapping Confidentiality (P2): M_s never leaks to net *)
+query attacker(local_map_secret).
+
+(* 2. P5 & P6: Rehydration requires prior Verifier Dispatch bound to APPROVED PCR & context *)
+query rt: bitstring, rid: rid_t, gid: gid_t, dreq: digest, pkE: pkey, site: bitstring, pol: policy_t;
+  inj-event(RehydrateAccepted(rt, rid, gid, dreq, pkE, site, pol))
+    ==> inj-event(DispatchAuthorized(rid, gid, dreq, pkE, site, pol)).
+
+(* 3. P7: Rehydration accepts only responses cryptographically signed by an attested Enclave *)
+query rt: bitstring, rid: rid_t, gid: gid_t, dreq: digest, pkE: pkey, site: bitstring, pol: policy_t;
+  inj-event(RehydrateAccepted(rt, rid, gid, dreq, pkE, site, pol))
+    ==> (inj-event(EnclaveSignedResp(rt, rid, gid, dreq, pkE))
+         && event(EnclaveAttested(pkE, PCR_APPROVED, site))).
+
+(* 4. P8: Single-use replay resistance on MapDereferenced (injective correspondence) *)
+query rid: rid_t, gid: gid_t, dreq: digest, pkE: pkey, site: bitstring, pol: policy_t;
+  inj-event(MapDereferenced(rid, gid, dreq, pkE, site, pol, local_map_secret))
+    ==> inj-event(DispatchAuthorized(rid, gid, dreq, pkE, site, pol)).
+
+(* Client Endpoint E/S_RAM *)
+let ClientProcess(pkV: pkey, qt: bitstring, expectedSite: bitstring, expectedPol: policy_t) =
+  new rid : rid_t;
+  new cnonce : bitstring;
+  let dreq = H((qt, rid, cnonce, expectedSite, expectedPol)) in
+  (* Send sanitized query Q_T and request metadata over untrusted network N/G *)
+  out(net, (rid, cnonce, qt, dreq, expectedSite, expectedPol));
+
+  (* Wait for signed ARCGrant from Verifier/Gateway *)
+  in(net, tau_s: bitstring);
+  let (g_id: gid_t, g_rid: rid_t, g_dreq: digest, g_pkE: pkey, g_site: bitstring, g_pol: policy_t, g_pcr: pcr)
+      = verify(tau_s, pkV) in
+  (* Fail-closed local grant checks (P5-P6) *)
+  if g_rid = rid && g_dreq = dreq && g_site = expectedSite && g_pol = expectedPol && g_pcr = PCR_APPROVED then
+  (* Receive tokenized response R_T + Enclave signature over untrusted net *)
+  in(net, (rt: bitstring, r_rid: rid_t, r_gid: gid_t, r_dreq: digest, sigE: bitstring));
+  let (s_rt: bitstring, s_rid: rid_t, s_dreq: digest, s_gid: gid_t, s_seq: bitstring)
+      = verify(sigE, g_pkE) in
+  (* ARC P7-P8 fail-closed return-path binding verification *)
+  if r_rid = rid && r_gid = g_id && r_dreq = dreq &&
+     s_rt = rt && s_rid = rid && s_dreq = dreq && s_gid = g_id && s_seq = SEQ_0 then
+  event RehydrateAccepted(rt, rid, g_id, dreq, g_pkE, expectedSite, expectedPol);
+  (* Local M_s is dereferenced strictly after all P5-P8 gates succeed and never exported *)
+  event MapDereferenced(rid, g_id, dreq, g_pkE, expectedSite, expectedPol, local_map_secret);
+  0.
+
+(* Verifier & Policy Decision Point V *)
+let VerifierProcess(skV: skey, pkNitro: pkey, site: bitstring) =
+  (* Step 1: Issue fresh attestation challenge n_e to Enclave C_j *)
+  new nonceE : bitstring;
+  out(net, (nonceE, site));
+  (* Step 2-3: Receive hardware Nitro attestation evidence from Enclave C_j *)
+  in(net, (attestDoc: bitstring, evSite: bitstring));
+  let (ev_pkE: pkey, ev_pcr: pcr, ev_nonce: bitstring, doc_site: bitstring) = verify(attestDoc, pkNitro) in
+  if ev_pcr = PCR_APPROVED && ev_nonce = nonceE && doc_site = site && evSite = site then
+  event EnclaveAttested(ev_pkE, ev_pcr, site);
+  (* Step 4: Receive client request metadata & issue short-lived context-bound grant tau_s *)
+  in(net, (rid: rid_t, cnonce: bitstring, qt: bitstring, dreq: digest, reqSite: bitstring, reqPol: policy_t));
+  if dreq = H((qt, rid, cnonce, reqSite, reqPol)) && reqSite = site && reqPol = POL_V2 then
+  new gid : gid_t;
+  let grantPayload = (gid, rid, dreq, ev_pkE, site, reqPol, ev_pcr) in
+  let tau_s = sign(grantPayload, skV) in
+  event DispatchAuthorized(rid, gid, dreq, ev_pkE, site, reqPol);
+  out(net, tau_s);
+  0.
+
+(* AWS Nitro Enclave C_j *)
+let EnclaveProcess(skNitro: skey, pkV: pkey, site: bitstring) =
+  in(net, (nonceE: bitstring, chSite: bitstring));
+  if chSite = site then
+  new skE : skey;
+  let pkE = pk(skE) in
+  let attestDoc = sign((pkE, PCR_APPROVED, nonceE, site), skNitro) in
+  out(net, (attestDoc, site));
+
+  (* Step 5-6: Process sanitized prompt only with valid Verifier grant tau_s *)
+  in(net, (tau_s: bitstring, qt: bitstring, cnonce: bitstring, rt: bitstring));
+  let (g_id: gid_t, g_rid: rid_t, g_dreq: digest, g_pkE: pkey, g_site: bitstring, g_pol: policy_t, g_pcr: pcr)
+      = verify(tau_s, pkV) in
+  if g_pkE = pkE && g_site = site && g_pcr = PCR_APPROVED && g_dreq = H((qt, g_rid, cnonce, g_site, g_pol)) then
+  event EnclaveSignedResp(rt, g_rid, g_id, g_dreq, pkE);
+  let sigE = sign((rt, g_rid, g_dreq, g_id, SEQ_0), skE) in
+  out(net, (rt, g_rid, g_id, g_dreq, sigE));
+  0.
+
+process
+  new skV : skey;
+  new skNitro : skey;
+  let pkV = pk(skV) in
+  let pkNitro = pk(skNitro) in
+  out(net, (pkV, pkNitro));
+  new qt_sample : bitstring;
+  (
+    (!ClientProcess(pkV, qt_sample, SITE_1, POL_V2)) |
+    (!VerifierProcess(skV, pkNitro, SITE_1)) |
+    (!EnclaveProcess(skNitro, pkV, SITE_1))
+  )

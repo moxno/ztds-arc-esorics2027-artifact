@@ -1,0 +1,81 @@
+{
+  "EifVersion": 4,
+  "Measurements": {
+    "HashAlgorithm": "Sha512_48 { .. }",
+    "PCR0": "655fdc97530449e8dbffd923fdc8c872d0fe5c0427facb086831c7326d2c9d996b212a44cc6b79a7ca4f67ccb7f627fc",
+    "PCR1": "4b4d5b3661b3efc12920900c80e126e4ce783c522de6c02a2a5bf7af3a2b9327b86776f188e4be1c1c404a129dbda493",
+    "PCR2": "9bbfe9af95991292c03db0fa1a0dd12d58e261633b3054bb0fe30bd97ec1c3aa6ae574625ca51204a180f91fada0b5e8"
+  },
+  "IsSigned": false,
+  "CheckCRC": true,
+  "ImageName": "ztds-arc-nitro-site1",
+  "ImageVersion": "b1040757096184bdc7ada0f38805fa17771aa1791d4db6804f7f12ee45d23fb6",
+  "Metadata": {
+    "BuildTime": "2026-10-12T19:53:45.648688709+00:00",
+    "BuildTool": "nitro-cli",
+    "BuildToolVersion": "1.5.0",
+    "OperatingSystem": "Linux",
+    "KernelVersion": "4.14.256",
+    "DockerInfo": {
+      "Architecture": "amd64",
+      "Author": "",
+      "Comment": "buildkit.dockerfile.v0",
+      "Config": {
+        "ArgsEscaped": true,
+        "AttachStderr": false,
+        "AttachStdin": false,
+        "AttachStdout": false,
+        "Cmd": [
+          "python3",
+          "-u",
+          "/app/enclave_arc_app.py"
+        ],
+        "Domainname": "",
+        "Env": [
+          "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+        ],
+        "Hostname": "",
+        "Image": "",
+        "OpenStdin": false,
+        "StdinOnce": false,
+        "Tty": false,
+        "User": "",
+        "WorkingDir": "/app"
+      },
+      "Created": "2026-10-12T19:53:45.563154846Z",
+      "DockerVersion": "",
+      "GraphDriver": {
+        "Data": {
+          "LowerDir": "/var/lib/docker/overlay2/ervdp78g43lcjiit3nrr3qb3r/diff:/var/lib/docker/overlay2/1gojj9soofghffvru08lqkenk/diff:/var/lib/docker/overlay2/85hi7bk58vki5iq1jc2kmlolh/diff:/var/lib/docker/overlay2/p63j6waui1hgy4mazjjuuzauw/diff:/var/lib/docker/overlay2/uhkv1y9402x8qvb6j46jqrnzx/diff:/var/lib/docker/overlay2/dbb33018c59c1e398bc9a3e244a0540ccc4aabb8e8d086d9c6f7a3fe2d26fd42/diff",
+          "MergedDir": "/var/lib/docker/overlay2/6hvrnz6wsmndzrh62tvq23vgx/merged",
+          "UpperDir": "/var/lib/docker/overlay2/6hvrnz6wsmndzrh62tvq23vgx/diff",
+          "WorkDir": "/var/lib/docker/overlay2/6hvrnz6wsmndzrh62tvq23vgx/work"
+        },
+        "Name": "overlay2"
+      },
+      "Id": "sha256:b1040757096184bdc7ada0f38805fa17771aa1791d4db6804f7f12ee45d23fb6",
+      "Metadata": {
+        "LastTagTime": "2026-10-12T19:53:45.596819222Z"
+      },
+      "Os": "linux",
+      "Parent": "",
+      "RepoDigests": [],
+      "RepoTags": [
+        "ztds-arc-nitro-site1:latest"
+      ],
+      "RootFS": {
+        "Layers": [
+          "sha256:15359ed2cd0007850fba9da4a6df03e518706999ab4c06b97e775a94bee8061b",
+          "sha256:142a08b469a103e1edd09cd6748329c45c25fa7974c0e713d03f58c3bdf0aec3",
+          "sha256:a5f7de971d317b39757eff5c71d99bf0b7f324b7f2f42cbb4d2fc103d551c58c",
+          "sha256:4880b0b18a4eb45db0ff43549a6e168e24462a052ed252bd26ea2fc2534150f4",
+          "sha256:4c175bf274b49000443d33149fc978cfc8bda8adb5bac82d9300373499447fd3",
+          "sha256:a2ab20ff0665d3c991137c40c6682251967083143937280555fd6e7676c1deb9",
+          "sha256:18a5bc1c9438ab688473891803c4ee207a7418b9fe253d7753dd82fd0adf9c33"
+        ],
+        "Type": "layers"
+      },
+      "Size": 179805487
+    }
+  }
+}

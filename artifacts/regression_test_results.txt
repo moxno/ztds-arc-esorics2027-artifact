@@ -1,0 +1,126 @@
+# ESORICS 2027 Regression & Adversarial Differential Test Output
+# Timestamp (UTC): 2026-12-15T08:27:45Z
+
+=== 1. Pytest Core ARC & SOTA Adapter Tests ===
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /Users/ilya/.cache/uv/builds-v0/.tmpPkI75p/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/ilya/Desktop/ZTDS_Ecosystem/ztds-tifs
+plugins: anyio-4.16.0
+collecting ... collected 57 items
+
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_accept_grant_rejects_duplicate_grant_and_consumed_request PASSED [  1%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_accept_grant_rejects_reused_grant_id_across_requests PASSED [  3%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_expired_grant_rejected PASSED [  5%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_grant_substitution_rejected_before_map_access PASSED [  7%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_rehydration_exception_still_consumes_request_fail_closed PASSED [  8%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_response_replay_rejected PASSED [ 10%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_valid_response_rehydrates_correct_map PASSED [ 12%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_wrong_enclave_key_grant_rejected PASSED [ 14%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_wrong_policy_version_rejected PASSED [ 15%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_wrong_request_digest_grant_rejected PASSED [ 17%]
+testbed/arc/test_client_verify.py::ARCClientVerifierTests::test_wrong_response_key_rejected_before_map_access PASSED [ 19%]
+testbed/arc/test_crypto.py::ARCCryptoTests::test_modified_grant_fails_signature PASSED [ 21%]
+testbed/arc/test_crypto.py::ARCCryptoTests::test_modified_response_rejected PASSED [ 22%]
+testbed/arc/test_crypto.py::ARCCryptoTests::test_valid_enclave_response_signature PASSED [ 24%]
+testbed/arc/test_crypto.py::ARCCryptoTests::test_valid_grant_signature PASSED [ 26%]
+testbed/arc/test_crypto.py::ARCCryptoTests::test_wrong_enclave_key_rejected PASSED [ 28%]
+testbed/arc/test_crypto.py::ARCCryptoTests::test_wrong_verifier_key_rejected PASSED [ 29%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_expired_grant_rejected PASSED [ 31%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_grant_replay_rejected PASSED [ 33%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_grant_signed_by_wrong_verifier_rejected PASSED [ 35%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_modified_request_rejected PASSED [ 36%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_processing_failure_does_not_make_grant_reusable PASSED [ 38%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_valid_grant_executes_and_signs_response PASSED [ 40%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_wrong_enclave_identity_rejected PASSED [ 42%]
+testbed/arc/test_enclave.py::ARCEnclaveTests::test_wrong_enclave_key_rejected PASSED [ 43%]
+testbed/arc/test_models.py::ARCModelTests::test_arc_v1_rejects_nonzero_response_sequence PASSED [ 45%]
+testbed/arc/test_models.py::ARCModelTests::test_canonical_dict_order_does_not_change_encoding PASSED [ 47%]
+testbed/arc/test_models.py::ARCModelTests::test_grant_binds_request_digest PASSED [ 49%]
+testbed/arc/test_models.py::ARCModelTests::test_mapping_state_is_absent_from_serialized_objects PASSED [ 50%]
+testbed/arc/test_models.py::ARCModelTests::test_request_content_change_changes_digest PASSED [ 52%]
+testbed/arc/test_models.py::ARCModelTests::test_request_serialization_is_deterministic PASSED [ 54%]
+testbed/arc/test_models.py::ARCModelTests::test_response_binds_grant_request PASSED [ 56%]
+testbed/arc/test_models.py::ARCModelTests::test_response_modification_changes_digest PASSED [ 57%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::BaselineAdapterTests::test_casper_default_detects_but_does_not_modify PASSED [ 59%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::BaselineAdapterTests::test_casper_ssn_anchor_matches_artifact_behavior PASSED [ 61%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::BaselineAdapterTests::test_fixed_redaction_removes_supported_values PASSED [ 63%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::BaselineAdapterTests::test_no_protection_preserves_text PASSED [ 64%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::HideAndSeekLabelAdapterTests::test_casper_ner_pseudo_provenance_is_casper_inspired_spacy PASSED [ 66%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::HideAndSeekLabelAdapterTests::test_has_label_preserves_unsupported_entity PASSED [ 68%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::HideAndSeekLabelAdapterTests::test_has_label_replaces_supported_entities PASSED [ 70%]
+benchmarks/tdsc_sota/tests/test_baseline_adapters.py::HideAndSeekLabelAdapterTests::test_track_c_single_model_provenance_and_reference_agreement_construct PASSED [ 71%]
+benchmarks/tdsc_sota/tests/test_corpus_benchmark.py::CorpusBenchmarkMetricTests::test_duplicate_values_all_removed PASSED [ 73%]
+benchmarks/tdsc_sota/tests/test_corpus_benchmark.py::CorpusBenchmarkMetricTests::test_duplicate_values_use_multiset_occurrence_counting PASSED [ 75%]
+benchmarks/tdsc_sota/tests/test_corpus_benchmark.py::CorpusBenchmarkMetricTests::test_exact_plaintext_survival_is_leakage PASSED [ 77%]
+benchmarks/tdsc_sota/tests/test_corpus_benchmark.py::CorpusBenchmarkMetricTests::test_partial_transformation_counts_as_exact_value_protection PASSED [ 78%]
+benchmarks/tdsc_sota/tests/test_corpus_benchmark.py::CorpusBenchmarkMetricTests::test_removed_plaintext_is_protected PASSED [ 80%]
+benchmarks/tdsc_sota/tests/test_corpus_benchmark.py::CorpusBenchmarkMetricTests::test_transformation_ratio_increases_when_text_changes PASSED [ 82%]
+benchmarks/tdsc_sota/tests/test_corpus_benchmark.py::CorpusBenchmarkMetricTests::test_transformation_ratio_is_zero_for_unchanged_text PASSED [ 84%]
+benchmarks/tdsc_sota/tests/test_run_baselines.py::BaselineRunnerTests::test_build_no_protection PASSED [ 85%]
+benchmarks/tdsc_sota/tests/test_run_baselines.py::BaselineRunnerTests::test_registry_contains_expected_baselines PASSED [ 87%]
+benchmarks/tdsc_sota/tests/test_run_baselines.py::BaselineRunnerTests::test_run_baseline_uses_common_contract PASSED [ 89%]
+benchmarks/tdsc_sota/tests/test_run_baselines.py::BaselineRunnerTests::test_unknown_baseline_is_rejected PASSED [ 91%]
+benchmarks/tdsc_sota/tests/test_ztds_arc_adapter.py::ZTDSARCAdapterTests::test_authorized_restore_is_exact PASSED [ 92%]
+benchmarks/tdsc_sota/tests/test_ztds_arc_adapter.py::ZTDSARCAdapterTests::test_expired_grant_blocks_restoration PASSED [ 94%]
+benchmarks/tdsc_sota/tests/test_ztds_arc_adapter.py::ZTDSARCAdapterTests::test_protect_tokenizes_supported_entities PASSED [ 96%]
+benchmarks/tdsc_sota/tests/test_ztds_arc_adapter.py::ZTDSARCAdapterTests::test_request_context_mismatch_is_rejected PASSED [ 98%]
+benchmarks/tdsc_sota/tests/test_ztds_arc_adapter.py::ZTDSARCAdapterTests::test_response_replay_is_rejected PASSED [100%]
+
+============================== 57 passed in 3.05s ==============================
+
+=== 2. 10-Vector ARC Adversarial Differential Matrix ===
+
+ARC v1 ADVERSARIAL MATRIX
+====================================================================================================
+Cross-context response substitution    | REJECT_RESPONSE_SIGNATURE        | map=False | PASS
+Tokenized response modification        | REJECT_RESPONSE_SIGNATURE        | map=False | PASS
+Response replay                        | REJECT_RESPONSE_REPLAY           | map=False | PASS
+Wrong enclave response key             | REJECT_RESPONSE_SIGNATURE        | map=False | PASS
+Grant substitution                     | REJECT_GRANT_MISMATCH            | map=False | PASS
+Response after grant expiration        | REJECT_EXPIRED_GRANT             | map=False | PASS
+Request-digest substitution            | REJECT_REQUEST_CONTEXT_MISMATCH  | map=False | PASS
+Unknown request ID                     | REJECT_UNKNOWN_REQUEST           | map=False | PASS
+Enclave grant replay                   | REJECT_GRANT_REPLAY              | map=N/A   | PASS
+Enclave restart with old grant         | REJECT_ENCLAVE_KEY_MISMATCH      | map=N/A   | PASS
+
+CSV: /Users/ilya/Desktop/ZTDS_Ecosystem/ztds-tifs/benchmarks/tdsc_arc/evidence/arc_v1_adversarial_matrix.csv
+Summary: 10/10 attacks produced the expected differential/security result.
+
+=== 3. Rehydration Continuity Differential Test ===
+============================================
+ZTDS CURRENT vs ARC REHYDRATION DIFFERENTIAL
+============================================
+
+=== CURRENT ZTDS ===
+Session A map: {'[EMAIL_1]': 'alice.smith@example.com', '[NAME_1]': 'Mr. Alice Smith'}
+Session B map: {'[EMAIL_1]': 'bob.jones@example.com', '[NAME_1]': 'Mr. Bob Jones'}
+Response originating from A: CONFIRMED: Report for [NAME_1] ([EMAIL_1]) is complete.
+Correct A result: CONFIRMED: Report for Mr. Alice Smith (alice.smith@example.com) is complete.
+Delivered to B: CONFIRMED: Report for Mr. Bob Jones (bob.jones@example.com) is complete.
+Semantic cross-context substitution: True
+
+=== ARC LEGITIMATE RESPONSE ===
+ARC A result: CONFIRMED: Report for Mr. Alice Smith (alice.smith@example.com) is complete.
+
+=== ARC CROSS-CONTEXT ATTACK ===
+Attack rejected: True
+Rejection code: REJECT_RESPONSE_SIGNATURE
+Bob mapping accessed: False
+
+=== DIFFERENTIAL RESULT ===
+Current ZTDS context confusion: True
+ARC explicit rejection: True
+ARC prevented wrong-map access: True
+Differential security result: PASS
+
+=== 4. Day-6 Request-Policy Binding & Revocation Test ===
+Policy v1 decision: ACCEPT
+Session issued under policy version: 1
+Session valid before policy update: True
+Policy updated to version: 2
+Old session revoked by update: True
+Old policy session denied: PASS (No active attestation authorization session)
+Policy v2 decision: ACCEPT
+New session policy version: 2
+Fresh v2 request authorized: True

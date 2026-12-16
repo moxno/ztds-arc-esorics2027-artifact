@@ -1,0 +1,50 @@
+{
+  "generated_at_utc": "2026-12-06T07:23:55.724356+00:00",
+  "documents": 300,
+  "results": {
+    "ztds_arc": {
+      "baseline": "ztds_arc",
+      "cls_acc": 1.0,
+      "qa_pre_f1": 0.5514,
+      "qa_post_f1": 1.0,
+      "qa_em": 1.0,
+      "rouge_1": 1.0,
+      "rouge_2": 1.0,
+      "rouge_l": 1.0,
+      "entity_restore_rate": 0.6753
+    },
+    "ztds_arc_hybrid": {
+      "baseline": "ztds_arc_hybrid",
+      "cls_acc": 1.0,
+      "qa_pre_f1": 0.5514,
+      "qa_post_f1": 0.9732,
+      "qa_em": 0.6667,
+      "rouge_1": 1.0,
+      "rouge_2": 1.0,
+      "rouge_l": 1.0,
+      "entity_restore_rate": 0.6753
+    },
+    "casper_ner_pseudo": {
+      "baseline": "casper_ner_pseudo",
+      "cls_acc": 0.55,
+      "qa_pre_f1": 0.542,
+      "qa_post_f1": 0.7778,
+      "qa_em": 0.2533,
+      "rouge_1": 0.9997,
+      "rouge_2": 0.9997,
+      "rouge_l": 0.9997,
+      "entity_restore_rate": 0.6753
+    },
+    "presidio_full": {
+      "baseline": "presidio_full",
+      "cls_acc": 0.6033,
+      "qa_pre_f1": 0.5497,
+      "qa_post_f1": 0.5497,
+      "qa_em": 0.0,
+      "rouge_1": 0.6736,
+      "rouge_2": 0.5339,
+      "rouge_l": 0.6736,
+      "entity_restore_rate": 0.1974
+    }
+  }
+}

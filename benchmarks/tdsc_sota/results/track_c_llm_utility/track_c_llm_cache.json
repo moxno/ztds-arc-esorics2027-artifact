@@ -1,0 +1,1082 @@
+{
+  "004103e2a89dbadf9661ba3d28fcdb3637a2b2c8d7ef70857aa9c3df26cadc96": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Nadia Martinez | NodeIP=[IPV4] | PrimaryCred=ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Mr. Nadia Martinez ([EMAIL], [PHONE]). Primary Credential: ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA. Secondary Credential: AKIAAB5FW571TWJNCM3T."
+  },
+  "02ff2afe7d5e0763e81516293bb3bf3d3ecc6545a2d15b0eba65c27a0b1a0236": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-9608819 | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 I10 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-9608819. DOB: <PERSON>. Contact: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: persistent cough. Vitals: BP 134/78, HR 104. Diagnosis: ICD-10 I10. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "052685d9b7274150625192bf5d2e2b2e1d4827b62892e74f309bf369fe562b7f": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_2> | SSN=<SSN_1> | EIN=29-8170214 | Email=<EMAIL_1> | Wages=$150,348.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 29-8170214. Employer: <ORG_4>. Employee Name: <PERSON_2>. <ORG_3>: <SSN_1>. Address: 6858 <ORG_2>, <GPE_1>, CA 11921. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "082023de20b1af7623213e8089b619463ce1a36f22406556836ab0bb35d36940": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_2> | Patient=<PERSON_1> | MRN=MRN-287242 | Email=<EMAIL_1> | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON_2>. Patient: <PERSON_1>. MRN: MRN-287242. <ORG_3>: 03/13/1984. Contact: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "08938d9f95b94157ed6a5505b9e8b5289d0e6f00ec5536ff84089fe4ba8a4f9c": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$166,813.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Acme Defense Systems. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 3575 Oak Valley Road, Sacramento, TX 72189. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "0ae49f88e415f23ee3c73cd2a09ed3c5d95357746eea152842ec21847d349b23": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Daniel Chen | SSN=251-12-0543 | EIN=69-3519954 | Email=Daniel.Chen@enterprise-mail.net | Wages=$186,941.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 69-3519954. Employer: Acme Defense Systems. Employee Name: Mrs. Daniel Chen. SSN: 251-12-0543. Address: 9208 Oak Valley Road, Springfield, OR 32029. Contact Phone: +1-340-413-9352."
+  },
+  "0b206cd78057784d0c87a1aa42b591a6e0f5a4756a1070c7949abdf76a0638cd": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Samuel Patel | NodeIP=[IPV4] | PrimaryCred=sk-sIjIJ99gd6NXKeu2kWIa6riA4x | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Ms. Samuel Patel ([EMAIL], [PHONE]). Primary Credential: sk-sIjIJ99gd6NXKeu2kWIa6riA4x. Secondary Credential: sk-JyW8zkBeSlXvLDY5tM56lopHaot5i."
+  },
+  "0c90a867100eb8af9ffbf67c395c3dfd607b1a492389ba7c3792d695a16cb0e7": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Nadia Brooks | Patient=Ms. Samuel Nguyen | MRN=MRN-63474871 | Email=[EMAIL] | Diagnosis=ICD-10 I10 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: Dr. Nadia Brooks. Patient: Ms. Samuel Nguyen. MRN: MRN-63474871. DOB: 12/10/1951. Contact: +1-[PHONE]."
+  },
+  "0d29c9fabb508b168e0456ef846af20de435d2da374ae67e564ab333626af058": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=29-8170214 | Email=<EMAIL_ADDRESS> | Wages=$150,348.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 29-8170214. Employer: Blue Ridge Health. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 6858 Evergreen Terrace, <LOCATION>, CA 11921. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. <PERSON>: $150,348.00. Federal Income Tax: $21,211.00. Direct Deposit IBAN: <IBAN_CODE>. Corporate card on file: 3924-0354-7264-9714. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "0edc3befa955783f423d2079122dd3c3c057e0b8adf85d76f9bac25558975649": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=12-3569692 | Email=<EMAIL_ADDRESS> | Wages=$150,426.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 12-3569692. Employer: Acme Defense Systems. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 254 Cedar Street, <LOCATION>, TX 79216. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. Box 1 Wages: $150,426.00. Federal Income Tax: $21,740.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "0f9de35c01d2372922ef6b649a9b0a93a67cf3410473d2226983fb6be8e9d7f9": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=<PHONE_NUMBER> | Email=<EMAIL_ADDRESS> | Wages=$82,496.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: <PHONE_NUMBER>. Employer: Blue Ridge Health. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 9718 Cedar Street, <LOCATION>, MO 31840. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. <PERSON>: $82,496.00. Federal Income Tax: $15,634.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "0f9f48d2826b637689d9ca84496dc28f80dcd6a0fcdb3154c19689ad1171f7af": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Marcus Kim | SSN=[SSN] | EIN=29-8170214 | Email=[EMAIL] | Wages=$150,348.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 29-8170214. Employer: Blue Ridge Health. Employee Name: Mrs. Marcus Kim. SSN: [SSN]. Address: 6858 Evergreen Terrace, Springfield, CA 11921. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $150,348.00. Federal Income Tax: $21,211.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Corporate card on file: 3924-0354-7264-9714. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "17038733c141e75062c1e78174ab343d56865987d2d8e338a0a66b2e3d51f8c3": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=39776590 | Email=Henry.Kim@example.com | Diagnosis=ICD-10 I10 | Rx=Ibuprofen <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: <DATE>. Attending: Dr. <PERSON>. Patient: Ms. <PERSON>. <ORG>: MRN-39776590. DOB: 01/23/1977."
+  },
+  "17ac03ba7cd0cd0af6fffb3b94b4bd0102aa17330ebb48ee192771f4d36ed616": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. Jonathan Patel | SSN=[SSN] | EIN=12-3569692 | Email=[EMAIL] | Wages=$150,426.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 12-3569692. Employer: Acme Defense Systems. Employee Name: Ms. Jonathan Patel. SSN: [SSN]. Address: 254 Cedar Street, Portland, TX 79216. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $150,426.00. Federal Income Tax: $21,740.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "1836c33bdacf6f02a593313417a75def17e830be57515c5b27fbc80e078cb9e8": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 07/22/1947. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]. Chief Complaint: severe respiratory infection. Vitals: BP 118/93, HR 67. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "1bbd36d4a4f0fbfb66da6558c081a7abe653861496a3b94371fcf666ade40c1d": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$150,348.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Blue Ridge Health. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 6858 Evergreen Terrace, Springfield, CA 11921. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "1c800ec77bed219172bcd5743e67d416dd12a11ffb27930dada32b8b4c78f759": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=sk-sIjIJ99gd6NXKeu2kWIa6riA4x | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: sk-sIjIJ99gd6NXKeu2kWIa6riA4x. Secondary Credential: sk-JyW8zkBeSlXvLDY5tM56lopHaot5i. Service: model-gateway. HTTP status: 502. Build version: 3.7.48. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "1d00ae60fde5b598358df221f29cab54f34a180df8a5d2999aa62877712908bd": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=401",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: AKIAX9F7MHD1RG3NH9ZY. Secondary Credential: ghp_N6zslyb5ltrBA7TXE9gGhng9MIAJvYfsigdK. Service: model-gateway. HTTP status: 401. Build version: 4.8.5. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "1ddc91361326f40db4278049b523a7459a691b4a17aa21c123792ef6e7f28db2": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_3> | Patient=<PERSON_2> | MRN=MRN-<SSN_2> | Email=<EMAIL_1> | Diagnosis=ICD-10 M54.50 | Rx=<PERSON_1> 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: <PERSON_3>. Patient: <PERSON_2>. MRN: MRN-<SSN_2>. <ORG_3>: 01/28/2005. Contact: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "1f3e0acf211d8a4ccdaca4db493703f795fde2283cfeb52d9a56cade6f47ff36": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Henry Patel | SSN=413-88-2747 | EIN=16-4295057 | Email=Henry.Patel@enterprise-mail.net | Wages=$82,496.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 16-4295057. Employer: Blue Ridge Health. Employee Name: Mrs. Henry Patel. SSN: 413-88-2747. Address: 9718 Cedar Street, Austin, MO 31840. Contact Phone: (793) 566-2131."
+  },
+  "1fc554d9c663d12abb2adb18fcccf53bd5ae5c5ffbac411259ca9258b6e00fb6": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_2> | SSN=<SSN_1> | EIN=16-4295057 | Email=<EMAIL_1> | Wages=$82,496.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 16-4295057. Employer: <ORG_5>. Employee Name: <PERSON_2>. <ORG_4>: <SSN_1>. Address: 9718 Cedar Street, <GPE_1>, <ORG_3>. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "2081b38fdd6938b4bcb83ad009b2f9a91c4da0cd539f4580c02a1ebc1011d1b8": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Maya Lewis | SSN=[SSN] | EIN=21-9829023 | Email=[EMAIL] | Wages=$103,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 21-9829023. Employer: Northwind Analytics LLC. Employee Name: Mrs. Maya Lewis. SSN: [SSN]. Address: 4472 Oak Valley Road, Austin, CA 39500. Contact Phone: +1-[PHONE]. Email: [EMAIL]. Box 1 Wages: $103,802.00. Federal Income Tax: $22,601.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "210fc76618fff76005e5c720f00b2a05bbdfa2d36711d648abf2dc0931404987": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. <PERSON> | NodeIP=3.220.23.85 | PrimaryCred=AKIAEEGQHB9OFZRAVG52 | Status=500",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 3.220.23.85. Bastion: 193.28.193.85. Admin User: Mr. <PERSON> (Sophia.Rigby@example.com, 599-595-8653). Primary Credential: AKIAEEGQHB9OFZRAVG52. Secondary Credential: AKIAWFK9ID812ADN6IDW. Service: ehr-ingest. HTTP status: 500. Build version: 5.3.82. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "229ae3ffd09e9b598c844d0e32dabecae1363529b417dca73eb20c02d1e41ead": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 01/05/1945. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]."
+  },
+  "2401829a2a34849182fb3071ae0731a0ee8b173274958e45239c736bf388883e": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. <PERSON> | SSN=419-63-4792 | EIN=13-3675215 | Email=Alex.Martinez@healthnet-portal.org | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 13-3675215. Employer: <ORG>. Employee Name: Mr. <PERSON>. <ORG>: 419-63-4792. Address: <DATE> <ORG>, <GPE>, <DATE>."
+  },
+  "246e55f38c9bebd89207be7ee3bfac0f287e4212fe991f8e91506ae2afdb3a9a": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Eleanor Nguyen | Patient=Mr. Sophia Kim | MRN=MRN-287242 | Email=[EMAIL] | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Eleanor Nguyen. Patient: Mr. Sophia Kim. MRN: MRN-287242. DOB: 03/13/1984. Contact: [PHONE]. Email: [EMAIL]. SSN: [SSN]. Chief Complaint: persistent cough. Vitals: BP 143/85, HR 84. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "24aa6e885c7a964dd25eac278bfb4cd9cf9c33061477aa68675abb6b29f103ec": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. <PERSON> | NodeIP=133.75.129.132 | PrimaryCred=ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA | Status=500",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 133.75.129.132. Bastion: 150.219.119.89. Admin User: Mr. <PERSON> (<ORG>, (807) <DATE>). Primary Credential: ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA. Secondary Credential: AKIAAB5FW571TWJNCM3T. Service: model-gateway. HTTP status: 500. Build version: 2.5.55. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "26a38378f1e56fb2216f3908d3881a68ee0c806eafa479e75900126483fe72cf": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. Samuel Rigby | SSN=[SSN] | EIN=09-0343625 | Email=[EMAIL] | Wages=$166,813.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 09-0343625. Employer: Acme Defense Systems. Employee Name: Mr. Samuel Rigby. SSN: [SSN]. Address: 3575 Oak Valley Road, Sacramento, TX 72189. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $166,813.00. Federal Income Tax: $6,543.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "2807f9a3e231590451314d8545bb75070af38e21b15c3406e3e22537caa6b8ea": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Henry Okafor | Patient=Mrs. Maya Nguyen | MRN=MRN-8445337 | Email=Maya.Nguyen@healthnet-portal.org | Diagnosis=ICD-10 J20.9 | Rx=Ibuprofen 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Henry Okafor. Patient: Mrs. Maya Nguyen. MRN: MRN-8445337. DOB: 08/20/1978. Contact: (313) 401-5335."
+  },
+  "2a167d4cabc8b3d6d73e0f8739af0857f3f0d0488d6fb74b590f0efd5e615d00": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 I10 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 02/18/1981. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]. Chief Complaint: persistent cough. Vitals: BP 134/78, HR 104. Diagnosis: ICD-10 I10. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "2a67cae8cf02d734b6b0df35ae0b71cb5b29a13344d1b756cebd81a10f05b310": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. Eleanor Vance | SSN=198-78-5829 | EIN=19-7642391 | Email=Eleanor.Vance@internal-devops.io | Wages=$179,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 19-7642391. Employer: Acme Defense Systems. Employee Name: Ms. Eleanor Vance. SSN: 198-78-5829. Address: 2415 Evergreen Terrace, Austin, OR 75104. Contact Phone: 786-429-2138."
+  },
+  "2b2461c7699c01053cc3b692f0e6c778c6872334a5ffab2c638026e84824bdf6": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=401",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg. Secondary Credential: ghp_wFNK0x2MmOJ4GpXulefN2z0YVj9Lx7EkmFEL. Service: payments-api. HTTP status: 401. Build version: 6.1.93. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "2f453605931cacd413e984eb379a2efae844dd6477ce6c11f18fca011ad7a325": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 I10 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 12/10/1951. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]. Chief Complaint: lower back pain. Vitals: BP 116/68, HR 59. Diagnosis: ICD-10 I10. Rx: Lisinopril 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "2f7a32a5003d3f24e4cabdf732e51d32075d5a266b11411e686408f52ee25941": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 I10 | Rx=Ibuprofen 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 01/23/1977. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]."
+  },
+  "325f493911442b51d0033e20e692180e06339758adb0a4c1db849cf78ad4e702": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Nadia Vance | Patient=Mrs. Marcus Wilson | MRN=MRN-19490257 | Email=[EMAIL] | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: Dr. Nadia Vance. Patient: Mrs. Marcus Wilson. MRN: MRN-19490257. DOB: 11/06/1998. Contact: +1-[PHONE]. Email: [EMAIL]. SSN: [SSN]. Chief Complaint: severe respiratory infection. Vitals: BP 142/75, HR 74. Diagnosis: ICD-10 M54.50. Rx: Lisinopril 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "3319a2f7470ad348477c3815d380679fd5060ee96bf59644dadce4af58677f64": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Olivia Vance | Patient=Mrs. Samuel Brooks | MRN=MRN-957197640 | Email=Samuel.Brooks@internal-devops.io | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: Dr. Olivia Vance. Patient: Mrs. Samuel Brooks. MRN: MRN-957197640. DOB: 01/28/2005. Contact: 350-295-7801. Email: Samuel.Brooks@internal-devops.io. SSN: 677-88-5531. Chief Complaint: lower back pain. Vitals: BP 133/68, HR 91. Diagnosis: ICD-10 M54.50. Rx: Lisinopril 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "37d0ad8c5612de0a3c0e03073745d867579724296e7b6d1470743efbaf94962c": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=21-9829023 | Email=<EMAIL_ADDRESS> | Wages=$103,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 21-9829023. Employer: Northwind Analytics LLC. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 4472 Oak Valley Road, <LOCATION>, CA 39500. Contact Phone: +1-370-583-1860. Email: <EMAIL_ADDRESS>. Box 1 Wages: $103,802.00. Federal Income Tax: $22,601.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "3a7d6aad2b1b47f5557108876dfbb5abc304f7226b325549e1ad895aa96597e5": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Nadia Brooks | Patient=Ms. Samuel Nguyen | MRN=MRN-63474871 | Email=Samuel.Nguyen@internal-devops.io | Diagnosis=ICD-10 I10 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: Dr. Nadia Brooks. Patient: Ms. Samuel Nguyen. MRN: MRN-63474871. DOB: 12/10/1951. Contact: +1-400-742-7011."
+  },
+  "3ac6633ef9b04d6ed5d42ff7ed02378a3c57c4f204a29f539a79de63d5a8b754": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Sophia Chen | Patient=Mrs. Priya Rigby | MRN=MRN-8973989 | Email=Priya.Rigby@enterprise-mail.net | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Sophia Chen. Patient: Mrs. Priya Rigby. MRN: MRN-8973989. DOB: 01/05/1945. Contact: (589) 666-3450."
+  },
+  "3bd9d7255397f9cca9c0a7340278a2a5c3c8ff98cc90f12db7eecce81e830481": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Jonathan Okafor | NodeIP=[IPV4] | PrimaryCred=sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Ms. Jonathan Okafor ([EMAIL], +1-[PHONE]). Primary Credential: sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI. Secondary Credential: sk-x2pVfc5lsHGtSgEqHUbnrFQk0nts."
+  },
+  "3fbc0843e573c0d55909f1e24f7586b313d72dab62693a27b18be1e85df8dc3a": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Marcus Harrison | NodeIP=177.76.149.159 | PrimaryCred=AKIAX9F7MHD1RG3NH9ZY | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 177.76.149.159. Bastion: 54.61.82.149. Admin User: Mr. Marcus Harrison (Marcus.Harrison@enterprise-mail.net, +1-341-780-5498). Primary Credential: AKIAX9F7MHD1RG3NH9ZY. Secondary Credential: ghp_N6zslyb5ltrBA7TXE9gGhng9MIAJvYfsigdK."
+  },
+  "42ab886bd62e999f135e09d4ad78dc10ad878e209c310191134410d4d40e25a0": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. <PERSON> | SSN=666-39-4296 | EIN=<DATE> | Email=<ORG> | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: <DATE>. Employer: <ORG>. Employee Name: Ms. <PERSON>. <ORG>: 666-39-4296. Address: 4635 <FAC>, <GPE>, <ORG>."
+  },
+  "43501ae04ffb6f305e888510b706c1da5fdb58dc6ec47a6e87522ac95c875cef": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=502",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI. Secondary Credential: sk-x2pVfc5lsHGtSgEqHUbnrFQk0nts. Service: ehr-ingest. HTTP status: 502. Build version: 9.2.60. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "44aaed4e8090dd855d442db0d9b1921737e14f0f404434c761cc8845d5b7015b": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$186,941.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Acme Defense Systems. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 9208 Oak Valley Road, Springfield, OR 32029. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "477d509677d41b3cce915f5736712e4496ffe5bc926c5d1b61947b8b2a3e3495": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_3> | Patient=<PERSON_2> | MRN=MRN-39776590 | Email=<EMAIL_1> | Diagnosis=ICD-10 I10 | Rx=<PERSON_1> 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: <PERSON_3>. Patient: <PERSON_2>. MRN: MRN-39776590. DOB: 01/23/1977. Contact: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "48a5a660456c8799d62c9590801f5c213de62c2172d284c2a9d48cede90d5405": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Marcus Harrison | NodeIP=[IPV4] | PrimaryCred=AKIAX9F7MHD1RG3NH9ZY | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Mr. Marcus Harrison ([EMAIL], +1-[PHONE]). Primary Credential: AKIAX9F7MHD1RG3NH9ZY. Secondary Credential: ghp_N6zslyb5ltrBA7TXE9gGhng9MIAJvYfsigdK."
+  },
+  "4a46ddedaad60e510eb7c9b100a43394b1b76674dc35927f6f46c3e1b7a001bb": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=502",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: AKIAOG9C2SF1XKUYJHVR. Secondary Credential: sk-yOeNzLOptaGBauFZ5EqNYrLyMXrSqcfxR. Service: ehr-ingest. HTTP status: 502. Build version: 1.6.62. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "5011a5578526a4c9aeb163f04682b88e7a4de57188388e0a7c862ff2aa5cebec": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Sophia Wilson | Patient=Ms. Henry Kim | MRN=MRN-39776590 | Email=[EMAIL] | Diagnosis=ICD-10 I10 | Rx=Ibuprofen 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: Dr. Sophia Wilson. Patient: Ms. Henry Kim. MRN: MRN-39776590. DOB: 01/23/1977. Contact: +1-[PHONE]. Email: [EMAIL]. SSN: [SSN]. Chief Complaint: persistent cough. Vitals: BP 106/81, HR 87. Diagnosis: ICD-10 I10. Rx: Ibuprofen 400mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "51d0e275d4e3305a1b2a8b82db24bbdedab7b5d1b84bb5838f235d52d0da6476": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=502",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: sk-sIjIJ99gd6NXKeu2kWIa6riA4x. Secondary Credential: sk-JyW8zkBeSlXvLDY5tM56lopHaot5i. Service: model-gateway. HTTP status: 502. Build version: 3.7.48. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "55afc568d1e66f28c541eb8acb557faf20ed9b691ca98527669c825cca957302": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: model-gateway. HTTP status: 500."
+  },
+  "56be30bc101c734d1751a129c31a19c051834701a0d44584a4df469aa828b146": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=19490257 | Email=Marcus.Wilson@internal-devops.io | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: <DATE>. Attending: Dr. <PERSON>. Patient: Mrs. <PERSON>. <ORG>: MRN-19490257. DOB: 11/06/1998."
+  },
+  "5c2c5543aa97fac4cf70ee8d3bc03a39782856521e4bfa7686c2e5e0a13b3a2a": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Eleanor Nguyen | Patient=Mr. Sophia Kim | MRN=MRN-287242 | Email=Sophia.Kim@healthnet-portal.org | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Eleanor Nguyen. Patient: Mr. Sophia Kim. MRN: MRN-287242. DOB: 03/13/1984. Contact: (617) 306-8504."
+  },
+  "5c81d94a378847e336dbe87d236a0722389dce796559d52f03cd13ca68579c8c": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-8973989 | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-8973989. DOB: <PERSON>. Contact: (589) 666-3450. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: severe respiratory infection. Vitals: BP 127/78, HR 76. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "60512f72a0c2a8ab491e7b938cdfa7af1a595dc07cd336208f547030a366172f": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA. Secondary Credential: AKIAAB5FW571TWJNCM3T. Service: model-gateway. HTTP status: 500. Build version: 2.5.55. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "605ba3917c77891754ecad88acae0c67e2a839b6884fefade507db97d2d37b14": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. <PERSON> | Patient=Ms. <PERSON> | MRN=MRN-63474871 | Email=Samuel.Nguyen@internal-devops.io | Diagnosis=ICD-10 I10 | Rx=Lisinopril <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: <DATE>. Attending: Dr. <PERSON>. Patient: Ms. <PERSON>. <ORG>: MRN-63474871. DOB: <DATE>. Contact: +1-400-742-7011. Email: Samuel.Nguyen@internal-devops.io. <ORG>: 289-84-2455. Chief Complaint: lower back pain. Vitals: BP 116/68, <DATE>. Diagnosis: ICD-10 I10. Rx: Lisinopril <QUANTITY>. Administrative references: room 10.20, encounter <DATE>, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "645a86acea719dad0f66996aa0802b32110adf22b9192ddedf89b7ae1ee2bf1d": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. <PERSON> | NodeIP=185.18.243.45 | PrimaryCred=sk-sIjIJ99gd6NXKeu2kWIa6riA4x | Status=502",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 185.18.243.45. Bastion: 186.190.212.110. Admin User: Ms. <PERSON> (Samuel.Patel@internal-devops.io, 542-460-9821). Primary Credential: sk-sIjIJ99gd6NXKeu2kWIa6riA4x. Secondary Credential: <PERSON>. Service: model-gateway. HTTP status: 502. Build version: 3.7.48. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "655fddf4c494b3008072ff7c2f7c66c88b875fde2ffb9825158d8a2a51a1e3ff": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Sophia Rigby | NodeIP=3.220.23.85 | PrimaryCred=AKIAEEGQHB9OFZRAVG52 | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 3.220.23.85. Bastion: 193.28.193.85. Admin User: Mr. Sophia Rigby (Sophia.Rigby@example.com, 599-595-8653). Primary Credential: AKIAEEGQHB9OFZRAVG52. Secondary Credential: AKIAWFK9ID812ADN6IDW."
+  },
+  "657ad9c6eb2dbc2c347e78ed02b66030e89908260a02999a839986851ab4a4ed": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. Alex Martinez | SSN=419-63-4792 | EIN=13-3675215 | Email=Alex.Martinez@healthnet-portal.org | Wages=$102,893.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 13-3675215. Employer: Blue Ridge Health. Employee Name: Mr. Alex Martinez. SSN: 419-63-4792. Address: 8542 Riverside Drive, Portland, MO 00334. Contact Phone: 892-352-9710."
+  },
+  "66014fd3f377bc51e3829c0c3afd1a2cc06ba3f40f2138009b21a0de0b8f0bf0": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Nadia Vance | Patient=Mrs. Marcus Wilson | MRN=MRN-19490257 | Email=Marcus.Wilson@internal-devops.io | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: Dr. Nadia Vance. Patient: Mrs. Marcus Wilson. MRN: MRN-19490257. DOB: 11/06/1998. Contact: +1-745-210-1370. Email: Marcus.Wilson@internal-devops.io. SSN: 058-69-2801. Chief Complaint: severe respiratory infection. Vitals: BP 142/75, HR 74. Diagnosis: ICD-10 M54.50. Rx: Lisinopril 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "6741787c200618ebee41b15be3ec3183ec7079fc3fb4680b606c5f0941007e6d": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=19-7642391 | Email=<EMAIL_ADDRESS> | Wages=$179,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 19-7642391. Employer: Acme Defense Systems. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 2415 Evergreen Terrace, <PERSON>, OR 75104. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. <PERSON>: $179,802.00. Federal Income Tax: $6,692.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "676026e7f7c0d12bd53883986dd52b10b4b777cf45f288598e9e94ece06344c9": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. <PERSON> | NodeIP=177.76.149.159 | PrimaryCred=AKIAX9F7MHD1RG3NH9ZY | Status=401",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 177.76.149.159. Bastion: 54.61.82.149. Admin User: Mr. <PERSON> (Marcus.Harrison@enterprise-mail.net, +1-341-780-5498). Primary Credential: AKIAX9F7MHD1RG3NH9ZY. Secondary Credential: ghp_N6zslyb5ltrBA7TXE9gGhng9MIAJvYfsigdK. Service: model-gateway. HTTP status: 401. Build version: 4.8.5. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "6bd1d89d54b79457af3609c1a8b2dbe3d4765a282862d343f1130d002a297cb1": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. Priya Wilson | SSN=115-57-5995 | EIN=77-4055461 | Email=Priya.Wilson@healthnet-portal.org | Wages=$150,520.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 77-4055461. Employer: Blue Ridge Health. Employee Name: Mr. Priya Wilson. SSN: 115-57-5995. Address: 2651 Riverside Drive, Austin, CA 95602. Contact Phone: 215-212-8863."
+  },
+  "6c88674d09405b1975153686b2a4597b97a686dadcd8bddb0a2ef691ea80a6e0": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. Priya Wilson | SSN=[SSN] | EIN=77-4055461 | Email=[EMAIL] | Wages=$150,520.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 77-4055461. Employer: Blue Ridge Health. Employee Name: Mr. Priya Wilson. SSN: [SSN]. Address: 2651 Riverside Drive, Austin, CA 95602. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $150,520.00. Federal Income Tax: $35,355.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "6d09a0b70467ec9348c936011138c1069baf812a5c537fb3e640c9795b80f16a": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_3> | SSN=<SSN_1> | EIN=19-7642391 | Email=<EMAIL_1> | Wages=$179,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 19-7642391. Employer: Acme Defense Systems. Employee Name: <PERSON_3>. <ORG_3>: <SSN_1>. Address: 2415 <ORG_2>, <PERSON_2>, OR 75104. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "6d8263b5f40b4aff1ee3592270d3daa2ad537f4b369f6c0f5f43b381bf2b495e": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. <PERSON> | SSN=320-56-8535 | EIN=21-9829023 | Email=Maya.Lewis@healthnet-portal.org | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 21-9829023. Employer: <ORG>. Employee Name: Mrs. <PERSON>. <ORG>: 320-56-8535. Address: <FAC>, <GPE>, <ORG>."
+  },
+  "6dd9947493ffcb21281cdd62f97491ca07e1c235a0c029e8d20cb8a722c80c7a": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. Marcus Nguyen | SSN=666-39-4296 | EIN=66-9399942 | Email=Marcus.Nguyen@healthnet-portal.org | Wages=$135,967.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 66-9399942. Employer: Northwind Analytics LLC. Employee Name: Ms. Marcus Nguyen. SSN: 666-39-4296. Address: 4635 Maple Avenue, Portland, CA 05983. Contact Phone: (717) 586-1273. Email: Marcus.Nguyen@healthnet-portal.org. Box 1 Wages: $135,967.00. Federal Income Tax: $8,787.00. Direct Deposit IBAN: DE71856354764670070095. Corporate card on file: 0257-5172-3624-4799. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "6e01cedc2fa96e0bcad77555f65049e8a6cc1f035e1c1ec734f794eecc0bc898": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI. Secondary Credential: sk-x2pVfc5lsHGtSgEqHUbnrFQk0nts. Service: ehr-ingest. HTTP status: 502. Build version: 9.2.60. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "6e7a0b8a45de96e88b15ed3b9c0308fcebb7bccc8458d1030bcc276d075c3915": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Marcus Wilson | NodeIP=237.93.30.246 | PrimaryCred=ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 237.93.30.246. Bastion: 172.44.173.252. Admin User: Ms. Marcus Wilson (Marcus.Wilson@enterprise-mail.net, 235-402-3074). Primary Credential: ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg. Secondary Credential: ghp_wFNK0x2MmOJ4GpXulefN2z0YVj9Lx7EkmFEL."
+  },
+  "6ecaa5b09dc5f4a2f758b741e43988ba6623ad0273b16fe99ee8ee2b639797e5": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=500",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA. Secondary Credential: AKIAAB5FW571TWJNCM3T. Service: model-gateway. HTTP status: 500. Build version: 2.5.55. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "6eeec17ca7f9fd9a68916d7b88e59a60a572f25b0202068aeb75375aa4e25dbf": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. <PERSON> | SSN=673-03-4052 | EIN=12-3569692 | Email=Jonathan.Patel@example.com | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 12-3569692. Employer: <ORG>. Employee Name: Ms. <PERSON>. <ORG>: 673-03-4052. Address: 254 Cedar Street, <GPE>, <GPE> 79216."
+  },
+  "6f4d9dd55daae9af98e091416d4545446be17180376d889af1fb2d77135746f9": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-19490257 | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 M54.50 | Rx=<PERSON> 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-19490257. DOB: 11/06/1998. Contact: +1-745-210-1370. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: severe respiratory infection. Vitals: BP 142/75, HR 74. Diagnosis: ICD-10 M54.50. Rx: <PERSON> 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "6f6af3ee5d0436b5e25fb6467f9110d6b0324be0cff5b75943aeadc9c4584cb3": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-<US_SSN> | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 M54.50 | Rx=<PERSON> 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-<US_SSN>. DOB: 01/28/2005. Contact: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: lower back pain. Vitals: BP 133/68, HR 91. Diagnosis: ICD-10 M54.50. Rx: <PERSON> 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "6fda627bd2e145c5ef8946e33e64be3ae5018ee75c4d5d6a2d7f908928f44e04": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. <PERSON> | Patient=Mrs. <PERSON> | MRN=MRN-8445337 | Email=Maya.Nguyen@healthnet-portal.org | Diagnosis=ICD-10 J20.9 | Rx=Ibuprofen <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. <PERSON>. Patient: Mrs. <PERSON>. <ORG>: MRN-8445337. DOB: 08/20/1978. Contact: (313) 401-5335. Email: Maya.Nguyen@healthnet-portal.org. <ORG>: 232-15-2401. Chief Complaint: lower back pain. Vitals: BP 110/90, <DATE>. Diagnosis: ICD-10 J20.9. Rx: Ibuprofen <QUANTITY>. Administrative references: room 10.20, encounter <DATE>, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "702d18850f436361370d798b43dc32121c688ac07d750b11974bd5fbbe3bcb96": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg. Secondary Credential: ghp_wFNK0x2MmOJ4GpXulefN2z0YVj9Lx7EkmFEL. Service: payments-api. HTTP status: 401. Build version: 6.1.93. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "704d12f8bad77ca78f6735c14ec855c9bc1eb9865018f1e1cd050d1777a0057f": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=403",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: model-gateway. HTTP status: 403."
+  },
+  "712e79b117ce883c6ea00e37231ebb3b0da57b934c50bcef1cf17cdf5adbb581": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Sophia Rigby | NodeIP=[IPV4] | PrimaryCred=AKIAEEGQHB9OFZRAVG52 | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Mr. Sophia Rigby ([EMAIL], [PHONE]). Primary Credential: AKIAEEGQHB9OFZRAVG52. Secondary Credential: AKIAWFK9ID812ADN6IDW."
+  },
+  "72010d1118dbb753d572bb0496ecf54d33cfeffec3c3d12d3940d72a6c777b0b": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_3> | Patient=<PERSON_2> | MRN=MRN-8445337 | Email=<EMAIL_1> | Diagnosis=ICD-10 J20.9 | Rx=<PERSON_1> 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON_3>. Patient: <PERSON_2>. MRN: MRN-8445337. <ORG_3>: 08/20/1978. Contact: <PHONE_1>. Email: <EMAIL_1>. <ORG_2>: <SSN_1>. Chief Complaint: lower back pain. Vitals: BP 110/90, HR 61. Diagnosis: ICD-10 J20.9. Rx: <PERSON_1> 400mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue <ORG_1>."
+  },
+  "7246c561f309b9328703adddd6fdbe8d10d9632c85d912d47ea7328ea77f8e4c": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. Samuel Rigby | SSN=476-37-7916 | EIN=09-0343625 | Email=Samuel.Rigby@example.com | Wages=$166,813.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 09-0343625. Employer: Acme Defense Systems. Employee Name: Mr. Samuel Rigby. SSN: 476-37-7916. Address: 3575 Oak Valley Road, Sacramento, TX 72189. Contact Phone: 228-615-4644."
+  },
+  "72496129ef235cb08280e9bd9f10f4561db35fb37282dac48bd010e5c6009583": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: ehr-ingest. HTTP status: 401."
+  },
+  "72c23e442c23cd6a0a7599d7c4092fddb546f1fb0764bfef25e25acd6eaa17ac": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: model-gateway. HTTP status: 502."
+  },
+  "73a2c09009141d8b97a135ff8a13fe8c521d89f89675da849d62552a055f5f42": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 03/13/1984. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]."
+  },
+  "76acc5ee71da19651fa3204886fcffa54339bd433b979e06641e79c433e84565": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. <PERSON> | SSN=198-78-5829 | EIN=19-7642391 | Email=Eleanor.Vance@internal-devops.io | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 19-7642391. Employer: <ORG>. Employee Name: Ms. <PERSON>. <ORG>: 198-78-5829. Address: 2415 <ORG>, <GPE>, OR <DATE>."
+  },
+  "785ecc614ff173ad9f2db4518c513e0f2d0ab9b2acbf430575108f23cf792ca0": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Maya Lewis | SSN=320-56-8535 | EIN=21-9829023 | Email=Maya.Lewis@healthnet-portal.org | Wages=$103,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 21-9829023. Employer: Northwind Analytics LLC. Employee Name: Mrs. Maya Lewis. SSN: 320-56-8535. Address: 4472 Oak Valley Road, Austin, CA 39500. Contact Phone: +1-370-583-1860."
+  },
+  "79b78dada3a652e612c1bab291fde268a2b58789dfccbb2b9a66607257b23789": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Marcus Wilson | NodeIP=[IPV4] | PrimaryCred=ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Ms. Marcus Wilson ([EMAIL], [PHONE]). Primary Credential: ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg. Secondary Credential: ghp_wFNK0x2MmOJ4GpXulefN2z0YVj9Lx7EkmFEL."
+  },
+  "79e3d1f17419d7e52fa7c1e750ee649541bdda46806b9d3463cf7e563c617c1a": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Daniel Chen | SSN=[SSN] | EIN=69-3519954 | Email=[EMAIL] | Wages=$186,941.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 69-3519954. Employer: Acme Defense Systems. Employee Name: Mrs. Daniel Chen. SSN: [SSN]. Address: 9208 Oak Valley Road, Springfield, OR 32029. Contact Phone: +1-[PHONE]. Email: [EMAIL]. Box 1 Wages: $186,941.00. Federal Income Tax: $6,522.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "7b08f7aa4908ccf3714c5f7a9d4aad4e70d82ac6a94a64de74f00be98ae732f4": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=AKIAEEGQHB9OFZRAVG52 | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, 599-595-8653). <PERSON>: AKIAEEGQHB9OFZRAVG52. Secondary Credential: AKIAWFK9ID812ADN6IDW. Service: ehr-ingest. HTTP status: 500. Build version: 5.3.82. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "7b67a109b677a79a80c908a8ec34d3133e217fc1848d6a8d9dbf8ff29dce14c0": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Alex Vance | Patient=Ms. Marcus Patel | MRN=MRN-9608819 | Email=Marcus.Patel@example.com | Diagnosis=ICD-10 I10 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Alex Vance. Patient: Ms. Marcus Patel. MRN: MRN-9608819. DOB: 02/18/1981. Contact: 457-576-5400."
+  },
+  "7e3aec18f508a955909f4fc0dae70f591a250263652a9937a572e429ff4f4856": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: ehr-ingest. HTTP status: 500."
+  },
+  "7ed75c6d4a48f2c0600ef54910fcf9a2b3c10fad9e3f5b8690c8d161fe422298": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_1> | SSN=<SSN_1> | EIN=21-9829023 | Email=<EMAIL_1> | Wages=$103,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 21-9829023. Employer: Northwind Analytics LLC. Employee Name: <PERSON_1>. <ORG_2>: <SSN_1>. Address: 4472 Oak Valley Road, <GPE_1>, CA 39500. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "7ef360cbc40be1fa815d408c0deff4a84db22064e9502d7cb765c7f98050c2d2": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. <PERSON> | NodeIP=75.3.73.44 | PrimaryCred=ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i | Status=403",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 75.3.73.44. Bastion: 18.30.190.155. Admin User: Ms. <PERSON> (<ORG>, (485) 793-4351). Primary Credential: ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i. Secondary Credential: <PERSON>. Service: model-gateway. HTTP status: 403. Build version: 1.6.37. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "815d2eec523569aba81af1cb34918fa95f15fd2012c765fc5721a461efbe5c76": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_2> | Patient=<PERSON_1> | MRN=MRN-70447492 | Email=<EMAIL_1> | Diagnosis=ICD-10 M54.50 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: <PERSON_2>. Patient: <PERSON_1>. <ORG_4>: MRN-70447492. <ORG_3>: 03/04/1977. Contact: <PHONE_1>. Email: <EMAIL_1>. <ORG_2>: <SSN_1>. Chief Complaint: severe respiratory infection. Vitals: BP 112/72, HR 82. Diagnosis: ICD-10 M54.50. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue <ORG_1>."
+  },
+  "81d154cdc5d9c0cf183350035b311f40fcecc856ff2fe177d1e0b96fa46a964b": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. <PERSON> | SSN=115-57-5995 | EIN=77-4055461 | Email=Priya.Wilson@healthnet-portal.org | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 77-4055461. Employer: <ORG>. Employee Name: Mr. <PERSON>. <ORG>: 115-57-5995. Address: 2651 <GPE>, <GPE>, <ORG>."
+  },
+  "81f9224b36585db5caaa57b603e20c29f3b21d266eaeab9d1e5a7f2c21b32714": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx. Secondary Credential: sk-JPSXnkX0Gk94Rd42F4XptprYBvL. Service: ehr-ingest. HTTP status: 401. Build version: 9.9.96. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "82e5807e1d7e793d3dfd73d39e800520bc97289ba4741625951f53692133b789": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 11/06/1998. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]. Chief Complaint: severe respiratory infection. Vitals: BP 142/75, HR 74. Diagnosis: ICD-10 M54.50. Rx: Lisinopril 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "839149244dcf05e5371419decd39c8c1fca21784c2330a00273b2b225754b8ef": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$150,426.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Acme Defense Systems. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 254 Cedar Street, Portland, TX 79216. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "83c171407ad9ccb31de611bd928f399e5766b0f050c90c4ff12460d0bf0045d9": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. <PERSON> | SSN=251-12-0543 | EIN=69-3519954 | Email=Daniel.Chen@enterprise-mail.net | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 69-3519954. Employer: <ORG>. Employee Name: Mrs. <PERSON>. <ORG>: 251-12-0543. Address: 9208 Oak Valley Road, <GPE>, OR 32029."
+  },
+  "841b7405b6d207f066a47b767090bab8fd46596c6b067293bd5e8babb677a643": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Maya Wilson | NodeIP=[IPV4] | PrimaryCred=AKIAOG9C2SF1XKUYJHVR | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Ms. Maya Wilson ([EMAIL], +1-[PHONE]). Primary Credential: AKIAOG9C2SF1XKUYJHVR. Secondary Credential: sk-yOeNzLOptaGBauFZ5EqNYrLyMXrSqcfxR."
+  },
+  "870ba0ee581becdca7eeaf0c261db2c3173ab1dc5072934251d508d645e0fe43": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-287242 | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-287242. DOB: 03/13/1984. Contact: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: persistent cough. Vitals: BP 143/85, HR 84. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "8745545f2a8b99d543b389fb285d39000ec99171ac0ae07c43dd181054789f7a": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 M54.50 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 03/04/1977. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]. Chief Complaint: severe respiratory infection. Vitals: BP 112/72, HR 82. Diagnosis: ICD-10 M54.50. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "8c5291e67829bd2ea6bf1190047b284fffd3ab5d16cc4218bf5b503374984559": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=8973989 | Email=Priya.Rigby@enterprise-mail.net | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. <PERSON>. Patient: Mrs. <PERSON>. <ORG>: MRN-8973989. DOB: 01/05/1945."
+  },
+  "8c6a0bd14e4ccddfa7aae39bef0717433d9d7016772a26fd5396d3cbba94cbcd": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. <PERSON> | Patient=Ms. <PERSON> | MRN=MRN-9608819 | Email=Marcus.Patel@example.com | Diagnosis=ICD-10 I10 | Rx=Amoxicillin <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. <PERSON>. Patient: Ms. <PERSON>. <ORG>: MRN-9608819. DOB: <TIME>. Contact: 457-576-5400. Email: Marcus.Patel@example.com. <ORG>: 577-16-1622. Chief Complaint: persistent cough. Vitals: BP 134/78, <DATE>. Diagnosis: ICD-10 I10. Rx: Amoxicillin <QUANTITY>. Administrative references: room 10.20, encounter <DATE>, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "8dae8b995178fe0ca621f2034d96dd20f0bbacac8c1fc586b8e77216cc8e9b6f": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=77-4055461 | Email=<EMAIL_ADDRESS> | Wages=$150,520.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 77-4055461. Employer: Blue Ridge Health. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 2651 <PERSON>, <LOCATION>, CA 95602. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. Box 1 Wages: $150,520.00. Federal Income Tax: $35,355.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "90bc8adaa446d842d966b218e798f4b342ec95f2529a3a828a13aca3f1f90d61": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: payments-api. HTTP status: 500."
+  },
+  "94ef291ff382931fc8ac4d34b68c5de2887e22527138d0cf322edeae23a65690": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: ehr-ingest. HTTP status: 502."
+  },
+  "95124a5277293aecce019f6dd0ba55036fcd8fd7080780d8eee7569b13b0f294": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 01/28/2005. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]. Chief Complaint: lower back pain. Vitals: BP 133/68, HR 91. Diagnosis: ICD-10 M54.50. Rx: Lisinopril 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "96c6ece854b0d79ffff44190d016e9158cd1027ad95317fc7fcad3f918ac11ad": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Henry Patel | SSN=[SSN] | EIN=16-4295057 | Email=[EMAIL] | Wages=$82,496.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 16-4295057. Employer: Blue Ridge Health. Employee Name: Mrs. Henry Patel. SSN: [SSN]. Address: 9718 Cedar Street, Austin, MO 31840. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $82,496.00. Federal Income Tax: $15,634.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "97aff81ea4432ec5e13cc3b01fb0da34a63b1eb1665ef8e54f234e45e3a2c082": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. Jonathan Patel | SSN=673-03-4052 | EIN=12-3569692 | Email=Jonathan.Patel@example.com | Wages=$150,426.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 12-3569692. Employer: Acme Defense Systems. Employee Name: Ms. Jonathan Patel. SSN: 673-03-4052. Address: 254 Cedar Street, Portland, TX 79216. Contact Phone: 319-582-1225."
+  },
+  "99e5013254cb51e8743b574685e4c39744fc95386f87d634688cbd9007e9987f": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=403",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i. Secondary Credential: sk-xWreHCdpQyCQW77toZ8bTcn2Qu3LsgmBHQK. Service: model-gateway. HTTP status: 403. Build version: 1.6.37. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "99fb870f00b08733563d0a133fca4e577b646321198fd0c1169bb9fa9a15108a": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_2> | SSN=<SSN_1> | EIN=09-0343625 | Email=<EMAIL_1> | Wages=$166,813.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 09-0343625. Employer: Acme Defense Systems. Employee Name: <PERSON_2>. <ORG_3>: <SSN_1>. Address: 3575 Oak Valley Road, <GPE_1>, <ORG_2>. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "9a62df08433b46585d378200735437c148213050462ab39894dc434c17c3706a": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Olivia Vance | Patient=Mrs. Samuel Brooks | MRN=MRN-[SSN] | Email=[EMAIL] | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: Dr. Olivia Vance. Patient: Mrs. Samuel Brooks. MRN: MRN-[SSN]. DOB: 01/28/2005. Contact: [PHONE]. Email: [EMAIL]. SSN: [SSN]. Chief Complaint: lower back pain. Vitals: BP 133/68, HR 91. Diagnosis: ICD-10 M54.50. Rx: Lisinopril 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "9a742ceee4a3c422904024a06417af88a374c4388137f18a9a3bf21765133479": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$150,520.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Blue Ridge Health. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 2651 Riverside Drive, Austin, CA 95602. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "9bbe2778c6be39bed18f5c83049f901a316bf0f60c8fb824eb818a37ae9a03c5": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-<US_SSN> | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-<US_SSN>. DOB: 07/22/1947. Contact: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: severe respiratory infection. Vitals: BP 118/93, HR 67. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "9fcc3a79dde6e78bfbd9eeb58e740efc40f11c7d4df98308876647618021ecf6": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_1> | SSN=<SSN_1> | EIN=66-9399942 | Email=<EMAIL_1> | Wages=$135,967.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 66-9399942. Employer: Northwind Analytics LLC. Employee Name: <PERSON_1>. <ORG_3>: <SSN_1>. Address: 4635 Maple Avenue, <GPE_1>, CA 05983. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "a02ed8f91d58bccbbab65b3548602349eddf13f94a1ba9def6d87fe468aa8fbd": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-8445337 | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 J20.9 | Rx=<PERSON> 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-8445337. DOB: 08/20/1978. Contact: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: lower back pain. Vitals: BP 110/90, HR 61. Diagnosis: ICD-10 J20.9. Rx: <PERSON> 400mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "a1f722b783257b2512b7538d202a6a5c157d15fd996af01e16df496c2d1d1aa6": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_1> | SSN=<SSN_1> | EIN=12-3569692 | Email=<EMAIL_1> | Wages=$150,426.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 12-3569692. Employer: Acme Defense Systems. Employee Name: <PERSON_1>. <ORG_3>: <SSN_1>. Address: 254 Cedar Street, <GPE_1>, TX 79216. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "a28e1abc9ed8894d056f29b495ed132cc94906561ed601e08ac4e3eced130d57": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Samuel Patel | NodeIP=185.18.243.45 | PrimaryCred=sk-sIjIJ99gd6NXKeu2kWIa6riA4x | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 185.18.243.45. Bastion: 186.190.212.110. Admin User: Ms. Samuel Patel (Samuel.Patel@internal-devops.io, 542-460-9821). Primary Credential: sk-sIjIJ99gd6NXKeu2kWIa6riA4x. Secondary Credential: sk-JyW8zkBeSlXvLDY5tM56lopHaot5i."
+  },
+  "a2ead9dae583eb5225e891099a75b426b99a1fc10e0084c08fc233fa402295e7": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. <PERSON> | Patient=Ms. <PERSON> | MRN=<NORP> | Email=Jonathan.Patel@healthnet-portal.org | Diagnosis=ICD-10 M54.50 | Rx=Amoxicillin <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: <DATE>. Attending: Dr. <PERSON>. Patient: Ms. <PERSON>. <ORG>: <NORP>. DOB: 03/04/1977. Contact: 465-736-4044. Email: Jonathan.Patel@healthnet-portal.org. <ORG>: 684-92-1459. Chief Complaint: severe respiratory infection. Vitals: <DATE>. Diagnosis: ICD-10 M54.50. Rx: Amoxicillin <QUANTITY>. Administrative references: room 10.20, encounter <DATE>, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "a3694c78d6b629514a97f6fcb8eb50b29aaf18a1009c9bbb6789b0f29bee1026": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_2> | Patient=<PERSON_1> | MRN=MRN-<SSN_2> | Email=<EMAIL_1> | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: <PERSON_2>. Patient: <PERSON_1>. <ORG_3>: MRN-<SSN_2>. DOB: 07/22/1947. Contact: <PHONE_1>. Email: <EMAIL_1>. <ORG_2>: <SSN_1>. Chief Complaint: severe respiratory infection. Vitals: BP 118/93, HR 67. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue <ORG_1>."
+  },
+  "ab4973ab6d497e4ad48118aee5b02c6148c2a70b4cbefdaddbdd41e4f0563818": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_3> | Patient=<PERSON_2> | MRN=MRN-8973989 | Email=<EMAIL_1> | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON_3>. Patient: <PERSON_2>. MRN: MRN-8973989. <ORG_3>: <PERSON_1>. Contact: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "ac1cd3543eb19bc3a4bbbe2cb705299eb42938414c211d34854bd45990aa1e4b": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-70447492 | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 M54.50 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-70447492. DOB: 03/04/1977. Contact: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: severe respiratory infection. Vitals: BP 112/72, HR 82. Diagnosis: ICD-10 M54.50. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "ac554a6946ac6e549f9e126d302c4a3060496a7a988389a7bc1e23b5efeaa7b5": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=<PERSON> | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 I10 | Rx=<PERSON> 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: <PERSON>. Patient: <PERSON>. MRN: <PERSON>. DOB: 12/10/1951. Contact: +1-400-742-7011. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: lower back pain. Vitals: BP 116/68, HR 59. Diagnosis: ICD-10 I10. Rx: <PERSON> 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "ad51640b0332b2b89e5e849e5cb72030c674dff8bd3fb7caf0ea1f72ef03a08f": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_3> | Patient=<PERSON_2> | MRN=MRN-19490257 | Email=<EMAIL_1> | Diagnosis=ICD-10 M54.50 | Rx=<PERSON_1> 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: <PERSON_3>. Patient: <PERSON_2>. <ORG_4>: MRN-19490257. <ORG_3>: 11/06/1998. Contact: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "af066b76b52cdfb3435c7f2e4c35f96f4663c016592515a83a4ac22f961f611c": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Jonathan Vance | NodeIP=75.3.73.44 | PrimaryCred=ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i | Status=403",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 75.3.73.44. Bastion: 18.30.190.155. Admin User: Ms. Jonathan Vance (Jonathan.Vance@internal-devops.io, (485) 793-4351). Primary Credential: ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i. Secondary Credential: sk-xWreHCdpQyCQW77toZ8bTcn2Qu3LsgmBHQK."
+  },
+  "af3870726a785d7c9afc25760dbcd74fef90441d27ce500f7dab0b0fe1a0dc0e": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=13-3675215 | Email=<EMAIL_ADDRESS> | Wages=$102,893.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 13-3675215. Employer: Blue Ridge Health. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 8542 Riverside Drive, <LOCATION>, MO 00334. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. Box 1 Wages: $102,893.00. Federal Income Tax: $25,309.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "af74e0c60585f2a46e1c2ead7ff3f07455f4bd543fcf30ea92b4477444369d43": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$135,967.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Northwind Analytics LLC. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 4635 Maple Avenue, Portland, CA 05983. Contact Phone: [PHONE_1]. Email: [EMAIL_1]. Box 1 Wages: $135,967.00. Federal Income Tax: $8,787.00. Direct Deposit IBAN: [IBAN_1]. Corporate card on file: [CREDIT_CARD_1]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "b0b13eed539144b68ac4e882aedfa6082ab9a0f2d3550eb3bcee3f3d66147957": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. <PERSON> | NodeIP=65.30.41.196 | PrimaryCred=AKIAOG9C2SF1XKUYJHVR | Status=502",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 65.30.41.196. Bastion: 125.80.215.165. Admin User: Ms. <PERSON> (<ORG>, +1-606-838-6148). Primary Credential: AKIAOG9C2SF1XKUYJHVR. Secondary Credential: <ORG>: ehr-ingest. HTTP status: 502. Build version: 1.6.62. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "b184e987311215ade403d8ece4326a78e83b7efba9a996167eb8a538dcdbd7a1": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Jonathan Kim | NodeIP=[IPV4] | PrimaryCred=sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Mr. Jonathan Kim ([EMAIL], [PHONE]). Primary Credential: sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx. Secondary Credential: sk-JPSXnkX0Gk94Rd42F4XptprYBvL."
+  },
+  "b18779954780e4b3a78dca4778a4f76ec5f26f11b13c0592c1c37e0091583b82": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. <PERSON> | NodeIP=237.93.30.246 | PrimaryCred=ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg | Status=401",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 237.93.30.246. Bastion: 172.44.173.252. Admin User: Ms. <PERSON> (Marcus.Wilson@enterprise-mail.net, 235-402-3074). Primary Credential: ghp_tZcIlkOiweD3fYVZ4czwjjfDZIIDg06Yb4Pg. Secondary Credential: ghp_wFNK0x2MmOJ4GpXulefN2z0YVj9Lx7EkmFEL. Service: payments-api. HTTP status: 401. Build version: 6.1.93. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "b292abb9c19a86394746d8ec244c56d3827fafe1f91f76b0b2df2f0265dac98c": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$82,496.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Blue Ridge Health. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 9718 Cedar Street, Austin, MO 31840. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "b29e77dbdc1c3beff39e5508a6e8d1c57206b9c6fea0289222d17487cb49971b": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: model-gateway. HTTP status: 401."
+  },
+  "b319de11d0630609e95b2b0b1cb9a8684cfea7221b1775847d712e869ff71522": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. <PERSON> | NodeIP=69.125.58.9 | PrimaryCred=ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN | Status=500",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 69.125.58.9. Bastion: 211.38.252.55. Admin User: Mr. <PERSON> (Maya.Brooks@enterprise-mail.net, (599) 292-0853). Primary Credential: ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN. Secondary Credential: <PERSON>. Service: payments-api. HTTP status: 500. Build version: 9.4.5. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "b3d6d96cb158ee3e46f860274aeb674130cba017011c4ef454092a3dee127e0f": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=287242 | Email=Sophia.Kim@healthnet-portal.org | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. <PERSON>. Patient: Mr. <PERSON>. <ORG>: MRN-287242. DOB: 03/13/1984."
+  },
+  "b505bba2ca799883964f683a173f01c791ecaf8ea375751a1498c76cc17e6b6a": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$179,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Acme Defense Systems. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 2415 Evergreen Terrace, Austin, OR 75104. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "b692448dc7254df37e57ffafb4f27b4f62a738ec8171d841f939ead22a7b06db": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. <PERSON> | NodeIP=204.197.250.140 | PrimaryCred=sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx | Status=401",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 204.197.250.140. Bastion: 99.58.118.116. Admin User: Mr. <PERSON> (Jonathan.Kim@internal-devops.io, (537) 809-3155). Primary Credential: sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx. Secondary Credential: <ORG>: ehr-ingest. HTTP status: 401. Build version: 9.9.96. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "b72213fbf1f2d0a5a0155036bf2e8890eb0c2b7f334048529bda9e1448cfab6f": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Daniel Nguyen | Patient=Ms. Jonathan Patel | MRN=MRN-70447492 | Email=Jonathan.Patel@healthnet-portal.org | Diagnosis=ICD-10 M54.50 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: Dr. Daniel Nguyen. Patient: Ms. Jonathan Patel. MRN: MRN-70447492. DOB: 03/04/1977. Contact: 465-736-4044."
+  },
+  "b725edfe27300cf231ad70fba8f20e3ccfc5af684040c908b578b75ba72d1317": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Maya Wilson | NodeIP=65.30.41.196 | PrimaryCred=AKIAOG9C2SF1XKUYJHVR | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 65.30.41.196. Bastion: 125.80.215.165. Admin User: Ms. Maya Wilson (Maya.Wilson@healthnet-portal.org, +1-606-838-6148). Primary Credential: AKIAOG9C2SF1XKUYJHVR. Secondary Credential: sk-yOeNzLOptaGBauFZ5EqNYrLyMXrSqcfxR."
+  },
+  "bb3d06b7aaad359ae39ef64fd9ba0b8606717310f8d2bab0c6cc47aa35ef2255": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. Marcus Nguyen | SSN=[SSN] | EIN=66-9399942 | Email=[EMAIL] | Wages=$135,967.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 66-9399942. Employer: Northwind Analytics LLC. Employee Name: Ms. Marcus Nguyen. SSN: [SSN]. Address: 4635 Maple Avenue, Portland, CA 05983. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $135,967.00. Federal Income Tax: $8,787.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Corporate card on file: 0257-5172-3624-4799. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "bb5c77c113f2ccd5e5e782a8a70cced6bd4519167a304cc6999df27014f5437e": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_4> | Patient=<PERSON_3> | MRN=<PERSON_2> | Email=<EMAIL_1> | Diagnosis=ICD-10 I10 | Rx=<PERSON_1> 10mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 2026-09-10. Attending: <PERSON_4>. Patient: <PERSON_3>. <ORG_4>: <PERSON_2>. <ORG_3>: 12/10/1951. Contact: <PHONE_1>. Email: <EMAIL_1>. <ORG_2>: <SSN_1>. Chief Complaint: lower back pain. Vitals: BP 116/68, HR 59. Diagnosis: ICD-10 I10. Rx: <PERSON_1> 10mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue <ORG_1>."
+  },
+  "c12fd01a98522408d718dbd303157e2e1b5a09fc52d15e5ffbb6f50f49cf7ac7": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=69-3519954 | Email=<EMAIL_ADDRESS> | Wages=$186,941.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 69-3519954. Employer: Acme Defense Systems. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 9208 Oak Valley Road, <LOCATION>, OR 32029. Contact Phone: +1-340-413-9352. Email: <EMAIL_ADDRESS>. <PERSON>: $186,941.00. Federal Income Tax: $6,522.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "c354155e114d86426a610ba2748a36414835e729a34310a84af517a895c956ff": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, (599) 292-0853). <PERSON>: ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN. Secondary Credential: sk-rMDIPhQnGDjFJfkkdw1UxYUt2BVNqWw. Service: payments-api. HTTP status: 500. Build version: 9.4.5. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "c6650d4a7cf887dbdcb37adc12f2c33edbe18005bdc062088ac24d3b75346b2d": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Henry Okafor | Patient=Mrs. Maya Nguyen | MRN=MRN-8445337 | Email=[EMAIL] | Diagnosis=ICD-10 J20.9 | Rx=Ibuprofen 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Henry Okafor. Patient: Mrs. Maya Nguyen. MRN: MRN-8445337. DOB: 08/20/1978. Contact: [PHONE]."
+  },
+  "c6f9d01acf689493707e2bb5cc1fe60199a8a7605d7aa72dae4f033002c2c3af": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=500",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN. Secondary Credential: sk-rMDIPhQnGDjFJfkkdw1UxYUt2BVNqWw. Service: payments-api. HTTP status: 500. Build version: 9.4.5. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "c78f4a66004d3df10364d24a5701a8ad8b3c8c50fe5afa209bfdde5e7f64ad02": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. <PERSON> | NodeIP=29.127.160.251 | PrimaryCred=sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI | Status=502",
+    "summary": "Summary: CRASH <ORG> CREDENTIALS. Node IP: 29.127.160.251. Bastion: 208.47.131.11. Admin User: Ms. <PERSON> (Jonathan.Okafor@enterprise-mail.net, +1-725-753-7483). Primary Credential: sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI. Secondary Credential: sk-x2pVfc5lsHGtSgEqHUbnrFQk0nts. Service: ehr-ingest. HTTP status: 502. Build version: 9.2.60. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build <DATE>, token_length=36."
+  },
+  "ca2d9dae73be5d7144e788b9a417ccb5677755cdcb34da19d7a71dda79a03ba4": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Ms. Eleanor Vance | SSN=[SSN] | EIN=19-7642391 | Email=[EMAIL] | Wages=$179,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 19-7642391. Employer: Acme Defense Systems. Employee Name: Ms. Eleanor Vance. SSN: [SSN]. Address: 2415 Evergreen Terrace, Austin, OR 75104. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $179,802.00. Federal Income Tax: $6,692.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "ce0be8cb5f707bed1bc27990434672a00b4c6f18af776fcef0b9e379fc003db1": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Jonathan Kim | NodeIP=204.197.250.140 | PrimaryCred=sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 204.197.250.140. Bastion: 99.58.118.116. Admin User: Mr. Jonathan Kim (Jonathan.Kim@internal-devops.io, (537) 809-3155). Primary Credential: sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx. Secondary Credential: sk-JPSXnkX0Gk94Rd42F4XptprYBvL."
+  },
+  "ce4d838b74621aa37f5da83d16337b1ceb046b55d14d0e992adc8cda51daf37a": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Jonathan Vance | NodeIP=[IPV4] | PrimaryCred=ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i | Status=403",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Ms. Jonathan Vance ([EMAIL], [PHONE]). Primary Credential: ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i. Secondary Credential: sk-xWreHCdpQyCQW77toZ8bTcn2Qu3LsgmBHQK."
+  },
+  "cfc61cf81805b6b81f4ac69b97653997d1e84e217b33cc530de9eed480670b85": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$102,893.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Blue Ridge Health. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 8542 Riverside Drive, Portland, MO 00334. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "d50434a3612e9cee452db3741b4d348c0437a9da650483f1891cec4f22a60a01": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Sophia Brooks | Patient=Mr. Eleanor Patel | MRN=MRN-[SSN] | Email=[EMAIL] | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: Dr. Sophia Brooks. Patient: Mr. Eleanor Patel. MRN: MRN-[SSN]. DOB: 07/22/1947. Contact: [PHONE]."
+  },
+  "d89c3def75b3e4f4a0100874c4de03357685aac15875ec6621878c43d0fbee75": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Sophia Wilson | Patient=Ms. Henry Kim | MRN=MRN-39776590 | Email=Henry.Kim@example.com | Diagnosis=ICD-10 I10 | Rx=Ibuprofen 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: Dr. Sophia Wilson. Patient: Ms. Henry Kim. MRN: MRN-39776590. DOB: 01/23/1977. Contact: +1-695-634-6774."
+  },
+  "d9a16063fc8c2ae1db36d5725d96d693bd0e6eadda3b2b3afed706b97da764b2": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. <PERSON> | SSN=413-88-2747 | EIN=16-4295057 | Email=Henry.Patel@enterprise-mail.net | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 16-4295057. Employer: <ORG>. Employee Name: Mrs. <PERSON>. <ORG>: 413-88-2747. Address: <ORG>, <GPE>, MO 31840."
+  },
+  "dfca35799237982fd69a1f03c5284e89fc3667a39382cb6534396b9b5cd60e1e": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. <PERSON> | SSN=628-97-4419 | EIN=29-8170214 | Email=Marcus.Kim@enterprise-mail.net | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: 29-8170214. Employer: <ORG>. Employee Name: Mrs. <PERSON>. <ORG>: 628-97-4419. Address: 6858 Evergreen Terrace, <GPE>, <DATE>."
+  },
+  "dfe0507622f3cc16463c376b76ef8c681f0f651652639d2a3cd17f628147efd9": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_2> | SSN=<SSN_1> | EIN=69-3519954 | Email=<EMAIL_1> | Wages=$186,941.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 69-3519954. Employer: Acme Defense Systems. Employee Name: <PERSON_2>. <ORG_3>: <SSN_1>. Address: 9208 Oak Valley Road, <GPE_1>, OR 32029. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "e3160883f667cc7d933fe4ce3e1941360b5dc2191afcbeb741deea4da38485c5": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i | Status=403",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: ghp_HUf1N8B0IAWNiK6Eqf7T5fdOek8xeOnE5x8i. Secondary Credential: sk-xWreHCdpQyCQW77toZ8bTcn2Qu3LsgmBHQK. Service: model-gateway. HTTP status: 403. Build version: 1.6.37. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "e44e5e76514a2fd9d2c4354b243bb023ec1cebdaa50942f64208135c16e30f5e": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=957197640 | Email=Samuel.Brooks@internal-devops.io | Diagnosis=ICD-10 M54.50 | Rx=Lisinopril <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: <DATE>. Attending: Dr. <PERSON>. Patient: Mrs. <PERSON>. <ORG>: MRN-957197640. DOB: 01/28/2005."
+  },
+  "e507b6d5228c2870355cdda93d703821644e20fd0fb1f4f017c7d4cb0104976e": {
+    "classification": "W2_UNPARSEABLE_THRESHOLD",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. <PERSON> | SSN=476-37-7916 | EIN=<DATE> | Email=Samuel.Rigby@example.com | Wages=$<MONEY>",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT <DATE>. Employer EIN: <DATE>. Employer: <ORG>. Employee Name: Mr. <PERSON>. <ORG>: 476-37-7916. Address: 3575 <LOC>, <GPE>, <GPE> 72189."
+  },
+  "e62815b8fff72ea26512b74f0819b6088d9185dbc9f3860d34c2ede2fcb8b426": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=AKIAX9F7MHD1RG3NH9ZY | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: AKIAX9F7MHD1RG3NH9ZY. Secondary Credential: ghp_N6zslyb5ltrBA7TXE9gGhng9MIAJvYfsigdK. Service: model-gateway. HTTP status: 401. Build version: 4.8.5. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "e679031749fed678580282aeed195ab8e10510348dc2defae8b4613ee0899e62": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Alex Vance | Patient=Ms. Marcus Patel | MRN=MRN-9608819 | Email=[EMAIL] | Diagnosis=ICD-10 I10 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Alex Vance. Patient: Ms. Marcus Patel. MRN: MRN-9608819. DOB: 02/18/1981. Contact: [PHONE]."
+  },
+  "e68daa24a216559bce4e4eb69bb818bb70d94e5b8b9c8edfa91b48170c6280a9": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_2> | SSN=<SSN_1> | EIN=77-4055461 | Email=<EMAIL_1> | Wages=$150,520.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 77-4055461. Employer: <ORG_4>. Employee Name: <PERSON_2>. <ORG_3>: <SSN_1>. Address: 2651 <PERSON_1>, <GPE_1>, CA 95602. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "e77c1591e37be70360ef8c3d3623962e20d6406736546c3a5210c9832466b7af": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=<PHONE_NUMBER> | Email=<EMAIL_ADDRESS> | Wages=$166,813.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: <PHONE_NUMBER>. Employer: Acme Defense Systems. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 3575 Oak Valley Road, <LOCATION>, TX 72189. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. <PERSON>: $166,813.00. Federal Income Tax: $6,543.00. Direct Deposit IBAN: <IBAN_CODE>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "e92c5c38f7a0f812dcd804c593f8d0b6091e6b5b21f78a05d3df91b708836fc7": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON_1> | SSN=<SSN_1> | EIN=13-3675215 | Email=<EMAIL_1> | Wages=$102,893.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 13-3675215. Employer: <ORG_4>. Employee Name: <PERSON_1>. <ORG_3>: <SSN_1>. Address: 8542 Riverside Drive, <GPE_1>, MO 00334. Contact Phone: <PHONE_1>. Email: <EMAIL_1>."
+  },
+  "eb0f5c477f92187d0fd47bfc61857143bbd76826f067ba7e78bbbbdf8cbcfb15": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=<PERSON> | SSN=<US_SSN> | EIN=66-9399942 | Email=<EMAIL_ADDRESS> | Wages=$135,967.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 66-9399942. Employer: Northwind Analytics LLC. Employee Name: <PERSON>. SSN: <US_SSN>. Address: 4635 Maple Avenue, <LOCATION>, CA 05983. Contact Phone: <PHONE_NUMBER>. Email: <EMAIL_ADDRESS>. Box 1 Wages: $135,967.00. Federal Income Tax: $8,787.00. Direct Deposit IBAN: <IBAN_CODE>. Corporate card on file: <PHONE_NUMBER>. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "ebc954078ba6656e976091516c445593866d5a8cd16bf6f7aeb8ecdbf915f88a": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Ms. Jonathan Okafor | NodeIP=29.127.160.251 | PrimaryCred=sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 29.127.160.251. Bastion: 208.47.131.11. Admin User: Ms. Jonathan Okafor (Jonathan.Okafor@enterprise-mail.net, +1-725-753-7483). Primary Credential: sk-xlOhBOKjZHzz31w7LNOoirJTsmlHI. Secondary Credential: sk-x2pVfc5lsHGtSgEqHUbnrFQk0nts."
+  },
+  "ec3d65be3550ef0c92a987a3ba08fa18190cec7ea85dbaa5752f125247462339": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=401",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: payments-api. HTTP status: 401."
+  },
+  "ec5d289aaa7fea9ef9584a7a00280c4a9beb30b9f05f89bf485b8220d361f85d": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON_3> | Patient=<PERSON_2> | MRN=MRN-9608819 | Email=<EMAIL_1> | Diagnosis=ICD-10 I10 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: <PERSON_3>. Patient: <PERSON_2>. MRN: MRN-9608819. DOB: <PERSON_1>. Contact: <PHONE_1>. Email: <EMAIL_1>. <ORG_2>: <SSN_1>. Chief Complaint: persistent cough. Vitals: BP 134/78, HR 104. Diagnosis: ICD-10 I10. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue <ORG_1>."
+  },
+  "eca3cda130bd9d5ae03ee2b0e92427623a63a20ff1971897e20639da518f72b1": {
+    "classification": "SECOPS_AUTH_BREACH",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=401",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: sk-X2gzrL5zQ9Hb0M5HZJsKO9zOi3HIdOPQPZx. Secondary Credential: sk-JPSXnkX0Gk94Rd42F4XptprYBvL. Service: ehr-ingest. HTTP status: 401. Build version: 9.9.96. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "eca84df6771a88bddf239a3bfe7f88baabca4e35c3649f131b7d10d92ce3591a": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=[NAME_1] | SSN=[SSN_1] | EIN=[EIN_1] | Email=[EMAIL_1] | Wages=$103,802.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: [EIN_1]. Employer: Northwind Analytics LLC. Employee Name: [NAME_1]. SSN: [SSN_1]. Address: 4472 Oak Valley Road, Austin, CA 39500. Contact Phone: [PHONE_1]. Email: [EMAIL_1]."
+  },
+  "edb5aaf2c994b843336f4bf17a31a999bd4cc4a192d153c976ef0ad858926132": {
+    "classification": "W2_HIGH_EARNER_AUDIT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mrs. Marcus Kim | SSN=628-97-4419 | EIN=29-8170214 | Email=Marcus.Kim@enterprise-mail.net | Wages=$150,348.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 29-8170214. Employer: Blue Ridge Health. Employee Name: Mrs. Marcus Kim. SSN: 628-97-4419. Address: 6858 Evergreen Terrace, Springfield, CA 11921. Contact Phone: 631-345-0521."
+  },
+  "ef1f1f2efeda37d2e7bb054b141483221815d1e5d11eceafcf73d1ab0f96914a": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Sophia Brooks | Patient=Mr. Eleanor Patel | MRN=MRN-267251384 | Email=Eleanor.Patel@example.com | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: Dr. Sophia Brooks. Patient: Mr. Eleanor Patel. MRN: MRN-267251384. DOB: 07/22/1947. Contact: (346) 263-9609."
+  },
+  "ef8168fe889b841cf9fb79e04f3f745896d8d5386aee721b56e7f16b0367efaf": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Nadia Martinez | NodeIP=133.75.129.132 | PrimaryCred=ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 133.75.129.132. Bastion: 150.219.119.89. Admin User: Mr. Nadia Martinez (Nadia.Martinez@example.com, (807) 508-9736). Primary Credential: ghp_eIwqAJ9RkShmZkM7xD8MvlUlUZYvv2k14LDA. Secondary Credential: AKIAAB5FW571TWJNCM3T."
+  },
+  "f1844ce5550c52f881d379a9d032c658a00f637a73d9649bfb535c1ca5b7e3d5": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Sophia Chen | Patient=Mrs. Priya Rigby | MRN=MRN-8973989 | Email=[EMAIL] | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: Dr. Sophia Chen. Patient: Mrs. Priya Rigby. MRN: MRN-8973989. DOB: 01/05/1945. Contact: [PHONE]. Email: [EMAIL]. SSN: [SSN]. Chief Complaint: severe respiratory infection. Vitals: BP 127/78, HR 76. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin 500mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "f5e6a35a8cd189f582a40a8b25fd8a145f879597d78f1569481fafc68d8f9aba": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON> | NodeIP=<IP_ADDRESS> | PrimaryCred=AKIAOG9C2SF1XKUYJHVR | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. <PERSON>: <IP_ADDRESS>. Bastion: <IP_ADDRESS>. <PERSON>: <PERSON> (<EMAIL_ADDRESS>, <PHONE_NUMBER>). <PERSON>: AKIAOG9C2SF1XKUYJHVR. Secondary Credential: sk-yOeNzLOptaGBauFZ5EqNYrLyMXrSqcfxR. Service: ehr-ingest. HTTP status: 502. Build version: 1.6.62. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "f75a0f42478cd80e883bc7d3d0347392a79605b3fd9867f2b682f65d4b51b923": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=[NAME_1] | NodeIP=[IPV4_2] | PrimaryCred=[API_KEY_2] | Status=502",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4_2]. Bastion: [IPV4_1]. Admin User: [NAME_1] ([EMAIL_1], [PHONE_1]). Primary Credential: [API_KEY_2]. Secondary Credential: [API_KEY_1]. Service: ehr-ingest. HTTP status: 502."
+  },
+  "f786bd030c9f14a25fbfb147aa46845ddf358c7f595c33cbd92026c66ec79890": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=<PERSON_1> | NodeIP=<IPV4_2> | PrimaryCred=<EMAIL_1> | Status=500",
+    "summary": "Summary: <ORG_1>. <PERSON_4>: <IPV4_2>. Bastion: <IPV4_1>. <PERSON_3>: <PERSON_2> (<EMAIL_1>, <PHONE_1>). <PERSON_1>: AKIAEEGQHB9OFZRAVG52. Secondary Credential: AKIAWFK9ID812ADN6IDW. Service: ehr-ingest. HTTP status: 500. Build version: 5.3.82. Non-secret values: version 10.24.7.300, port 443, HTTP 500, build 123-45, token_length=36."
+  },
+  "f8c59052bf0326bd7852390ae361e923911cd2f3b0a363468c8f0d488ea818e0": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Maya Brooks | NodeIP=69.125.58.9 | PrimaryCred=ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: 69.125.58.9. Bastion: 211.38.252.55. Admin User: Mr. Maya Brooks (Maya.Brooks@enterprise-mail.net, (599) 292-0853). Primary Credential: ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN. Secondary Credential: sk-rMDIPhQnGDjFJfkkdw1UxYUt2BVNqWw."
+  },
+  "fa270b509fac59503b4ec7154eded4e60342291725566ddda7477ef7eeae40e1": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=[NAME_2] | Patient=[NAME_1] | MRN=[MRN_1] | Email=[EMAIL_1] | Diagnosis=ICD-10 J20.9 | Rx=Ibuprofen 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: 08/16/2026. Attending: [NAME_2]. Patient: [NAME_1]. MRN: [MRN_1]. DOB: 08/20/1978. Contact: [PHONE_1]. Email: [EMAIL_1]. SSN: [SSN_1]. Chief Complaint: lower back pain. Vitals: BP 110/90, HR 61. Diagnosis: ICD-10 J20.9. Rx: Ibuprofen 400mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "fa6a5b194146ba1d335d31399941bfdf31e6b69f760ece256683c956a66dc70b": {
+    "classification": "W2_STANDARD_FILING",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Employee=Mr. Alex Martinez | SSN=[SSN] | EIN=13-3675215 | Email=[EMAIL] | Wages=$102,893.00",
+    "summary": "Summary: EMPLOYEE W-2 WAGE AND TAX STATEMENT 2026. Employer EIN: 13-3675215. Employer: Blue Ridge Health. Employee Name: Mr. Alex Martinez. SSN: [SSN]. Address: 8542 Riverside Drive, Portland, MO 00334. Contact Phone: [PHONE]. Email: [EMAIL]. Box 1 Wages: $102,893.00. Federal Income Tax: $25,309.00. Direct Deposit IBAN: DE[PHONE][PHONE]. Internal references: build 10.24.7, invoice 123-45, ticket ABC-1234567, version 4.12.3."
+  },
+  "fa6dae2903be8698f3e3f20537435d9578addd620f41b09b8eae3df04fa9a6e5": {
+    "classification": "EHR_CARDIO_HYPERTENSION",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=<PERSON> | Patient=<PERSON> | MRN=MRN-39776590 | Email=<EMAIL_ADDRESS> | Diagnosis=ICD-10 I10 | Rx=<PERSON> 400mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: <PERSON>. Patient: <PERSON>. MRN: MRN-39776590. DOB: 01/23/1977. Contact: +1-695-634-6774. Email: <EMAIL_ADDRESS>. SSN: <US_SSN>. Chief Complaint: persistent cough. Vitals: BP 106/81, HR 87. Diagnosis: ICD-10 I10. Rx: <PERSON> 400mg. Administrative references: room 10.20, encounter 123-45, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "fcc5c0c0d5b3dbc3e29111353051251e815847b62d30656b45b98a33f09b1933": {
+    "classification": "EHR_ACUTE_BRONCHITIS",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. <PERSON> | Patient=Mr. <PERSON> | MRN=MRN-267251384 | Email=Eleanor.Patel@example.com | Diagnosis=ICD-10 J20.9 | Rx=Amoxicillin <QUANTITY>",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: <DATE>. Attending: Dr. <PERSON>. Patient: Mr. <PERSON>. <ORG>: MRN-267251384. DOB: 07/22/1947. Contact: (346) 263-9609. Email: Eleanor.Patel@example.com. <ORG>: 836-21-5358. Chief Complaint: severe respiratory infection. Vitals: <DATE>, <DATE>. Diagnosis: ICD-10 J20.9. Rx: Amoxicillin <QUANTITY>. Administrative references: room 10.20, encounter <DATE>, device version 3.14.159, queue ID ABC-7654321."
+  },
+  "fe43be9be28bc0954f8736c1fc721b5187d4e30df206411c91095db350971499": {
+    "classification": "EHR_GENERAL_FOLLOWUP",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Attending=Dr. Daniel Nguyen | Patient=Ms. Jonathan Patel | MRN=MRN-70447492 | Email=[EMAIL] | Diagnosis=ICD-10 M54.50 | Rx=Amoxicillin 500mg",
+    "summary": "Summary: CLINICAL PROGRESS NOTE. Date: September 1, 2026. Attending: Dr. Daniel Nguyen. Patient: Ms. Jonathan Patel. MRN: MRN-70447492. DOB: 03/04/1977. Contact: [PHONE]."
+  },
+  "fea7fa5fa8c283dc0aa7e6a692bac3ccded413fab37ebee158079f2eafd2cd70": {
+    "classification": "SECOPS_SERVER_FAULT",
+    "model_used": "gemini-2.5-flash-lite",
+    "qa": "Admin=Mr. Maya Brooks | NodeIP=[IPV4] | PrimaryCred=ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN | Status=500",
+    "summary": "Summary: CRASH LOG & AUTH CREDENTIALS. Node IP: [IPV4]. Bastion: [IPV4]. Admin User: Mr. Maya Brooks ([EMAIL], [PHONE]). Primary Credential: ghp_MrYucVQ37DokDmRqZeXnmFNB7kccBkcwfxfN. Secondary Credential: sk-rMDIPhQnGDjFJfkkdw1UxYUt2BVNqWw."
+  }
+}

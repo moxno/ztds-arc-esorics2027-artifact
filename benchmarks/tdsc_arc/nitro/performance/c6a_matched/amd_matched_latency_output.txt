@@ -1,0 +1,41 @@
+MATCHED LIVE NITRO: BASELINE vs ARC
+============================================================================
+Trials/config: 100
+Warmup/config: 10
+Same EIF / same vsock / same workload
+
+Running 1KiB (1024 bytes)...
+  baseline mean: 0.3695 ms
+  ARC mean:      0.8799 ms
+  incremental:   0.5105 ms
+  overhead:      138.2%
+  baseline p95:  0.4094 ms
+  ARC p95:       0.9595 ms
+
+Running 4KiB (4096 bytes)...
+  baseline mean: 0.4090 ms
+  ARC mean:      0.9355 ms
+  incremental:   0.5265 ms
+  overhead:      128.7%
+  baseline p95:  0.4475 ms
+  ARC p95:       1.0162 ms
+
+Running 16KiB (16384 bytes)...
+  baseline mean: 0.5311 ms
+  ARC mean:      1.0730 ms
+  incremental:   0.5419 ms
+  overhead:      102.0%
+  baseline p95:  0.5910 ms
+  ARC p95:       1.1378 ms
+
+Running 64KiB (65536 bytes)...
+  baseline mean: 1.0799 ms
+  ARC mean:      1.7775 ms
+  incremental:   0.6976 ms
+  overhead:      64.6%
+  baseline p95:  1.1935 ms
+  ARC p95:       1.8763 ms
+
+============================================================================
+Raw: /home/ec2-user/ztds-arc-amd/benchmarks/tdsc_arc/nitro/performance/c6i_matched/arc_v1_matched_latency_raw.csv
+Summary: /home/ec2-user/ztds-arc-amd/benchmarks/tdsc_arc/nitro/performance/c6i_matched/arc_v1_matched_latency_summary.csv

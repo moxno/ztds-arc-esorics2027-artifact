@@ -1,0 +1,92 @@
+{
+  "generated_at_utc": "2026-12-06T07:34:02.795990+00:00",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "documents": 30,
+  "summary": {
+    "no_protection": {
+      "baseline": "no_protection",
+      "model": "gemini-2.5-flash",
+      "documents": 30,
+      "cls_agreement": 1.0,
+      "qa_pre_f1": 1.0,
+      "qa_post_f1": 1.0,
+      "qa_em": 1.0,
+      "rouge_l": 1.0,
+      "entity_restore_rate": 0.625,
+      "token_integrity_rate": null
+    },
+    "has_label": {
+      "baseline": "has_label",
+      "model": "gemini-2.5-flash",
+      "documents": 30,
+      "cls_agreement": 0.6,
+      "qa_pre_f1": 0.7844,
+      "qa_post_f1": 0.7844,
+      "qa_em": 0.0,
+      "rouge_l": 0.5882,
+      "entity_restore_rate": 0.375,
+      "token_integrity_rate": 0.8376
+    },
+    "fixed_redaction": {
+      "baseline": "fixed_redaction",
+      "model": "gemini-2.5-flash",
+      "documents": 30,
+      "cls_agreement": 0.9667,
+      "qa_pre_f1": 0.8916,
+      "qa_post_f1": 0.8916,
+      "qa_em": 0.0,
+      "rouge_l": 0.8814,
+      "entity_restore_rate": 0.4062,
+      "token_integrity_rate": 0.6889
+    },
+    "presidio_full": {
+      "baseline": "presidio_full",
+      "model": "gemini-2.5-flash",
+      "documents": 30,
+      "cls_agreement": 0.8333,
+      "qa_pre_f1": 0.6502,
+      "qa_post_f1": 0.6502,
+      "qa_em": 0.0,
+      "rouge_l": 0.6465,
+      "entity_restore_rate": 0.1406,
+      "token_integrity_rate": 0.771
+    },
+    "casper_ner_pseudo": {
+      "baseline": "casper_ner_pseudo",
+      "model": "gemini-2.5-flash",
+      "documents": 30,
+      "cls_agreement": 0.7333,
+      "qa_pre_f1": 0.6451,
+      "qa_post_f1": 0.9005,
+      "qa_em": 0.4667,
+      "rouge_l": 0.9547,
+      "entity_restore_rate": 0.6771,
+      "token_integrity_rate": 0.7048
+    },
+    "ztds_arc": {
+      "baseline": "ztds_arc",
+      "model": "gemini-2.5-flash",
+      "documents": 30,
+      "cls_agreement": 1.0,
+      "qa_pre_f1": 0.588,
+      "qa_post_f1": 1.0,
+      "qa_em": 1.0,
+      "rouge_l": 0.9547,
+      "entity_restore_rate": 0.6771,
+      "token_integrity_rate": 0.7812
+    },
+    "ztds_arc_hybrid": {
+      "baseline": "ztds_arc_hybrid",
+      "model": "gemini-2.5-flash",
+      "documents": 30,
+      "cls_agreement": 1.0,
+      "qa_pre_f1": 0.588,
+      "qa_post_f1": 1.0,
+      "qa_em": 1.0,
+      "rouge_l": 1.0,
+      "entity_restore_rate": 0.625,
+      "token_integrity_rate": 0.7451
+    }
+  }
+}

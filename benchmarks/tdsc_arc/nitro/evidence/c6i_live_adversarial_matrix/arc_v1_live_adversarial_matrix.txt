@@ -1,0 +1,16 @@
+
+ARC v1 LIVE NITRO ADVERSARIAL MATRIX
+============================================================================================================
+Invalid verifier signature             | REJECT_INVALID_GRANT                 | map=N/A   | PASS
+Expired grant                          | REJECT_EXPIRED_GRANT                 | map=N/A   | PASS
+Wrong request ID                       | REJECT_REQUEST_ID_MISMATCH           | map=N/A   | PASS
+Modified request / Dreq                | REJECT_REQUEST_CONTEXT_MISMATCH      | map=N/A   | PASS
+Wrong enclave key                      | REJECT_ENCLAVE_KEY_MISMATCH          | map=N/A   | PASS
+Wrong enclave identity                 | REJECT_ENCLAVE_ID_MISMATCH           | map=N/A   | PASS
+Wrong policy version                   | REJECT_POLICY_VERSION_MISMATCH       | map=N/A   | PASS
+Enclave grant replay                   | REJECT_GRANT_REPLAY                  | map=N/A   | PASS
+Signed response tampering              | REJECT_RESPONSE_SIGNATURE            | map=False | PASS
+Alice -> Bob cross-context swap        | REJECT_REQUEST_ID_MISMATCH           | map=False | PASS
+
+Summary: 10/10 live attacks produced the expected security result.
+CSV: /home/ec2-user/ztds-arc-live/benchmarks/tdsc_arc/nitro/evidence/c6i_live_adversarial_matrix/arc_v1_live_adversarial_matrix.csv

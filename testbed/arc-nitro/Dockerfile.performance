@@ -1,0 +1,18 @@
+# BENCHMARK-ONLY ARC Nitro image
+#
+# Contains an intentionally unprotected baseline command solely for
+# matched performance comparison. Not a security/production deployment.
+FROM public.ecr.aws/amazonlinux/amazonlinux:2023
+
+RUN dnf install -y python3 python3-pip && dnf clean all
+
+WORKDIR /app
+
+COPY requirements.txt /app/requirements.txt
+RUN pip3 install --no-cache-dir -r /app/requirements.txt
+
+COPY nsm_client.py /app/nsm_client.py
+COPY verifier_public_key.bin /app/verifier_public_key.bin
+COPY enclave_arc_perf_app.py /app/enclave_arc_perf_app.py
+
+CMD ["python3", "-u", "/app/enclave_arc_perf_app.py"]

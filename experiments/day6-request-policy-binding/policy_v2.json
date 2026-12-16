@@ -1,0 +1,29 @@
+{
+  "policy_id": "ztds-nitro-attestation-v1",
+  "version": 2,
+  "attestation": {
+    "trust_anchor": {
+      "name": "AWS Nitro Enclaves Root-G1",
+      "sha256": "641A0321A3E244EFE456463195D606317ED7CDCC3C1756E09893F3C68F79BB5B"
+    },
+    "cose_algorithm": "ES384",
+    "pcr_digest": "SHA384",
+    "max_attestation_age_seconds": 900,
+    "required_user_data": "ZTDS-Day2",
+    "expected_pcrs": {
+      "0": "0927544cae82437413bb57bd195c883f5175e98443e0ce8922fa6318c40dfadfed19841f06e3310d9b1458a864e5d902",
+      "1": "4b4d5b3661b3efc12920900c80e126e4ce783c522de6c02a2a5bf7af3a2b9327b86776f188e4be1c1c404a129dbda493",
+      "2": "7fba493118359b35d6e65410b8da389bc5b56df685587c4c6ce8ff66273872a65060c5aa7c4ff400125e496f46747b78"
+    }
+  },
+  "authorization": {
+    "session_ttl_seconds": 60,
+    "allowed_actions": [
+      "process"
+    ]
+  },
+  "transport": {
+    "enclave_cid": 16,
+    "vsock_port": 5000
+  }
+}

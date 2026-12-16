@@ -1,0 +1,199 @@
+{
+  "generated_at_utc": "2026-12-06T07:23:21.235613+00:00",
+  "seed": 20270108,
+  "cases_total": 250,
+  "results": {
+    "casper_ner_pseudo": {
+      "baseline": "casper_ner_pseudo",
+      "cases": 250,
+      "total_targets": 460,
+      "total_protected": 220,
+      "overall_recall": 0.4783,
+      "overall_leakage_rate": 0.5217,
+      "f6_return_path_restore_success": "20/40",
+      "f6_return_path_restore_rate": 0.5,
+      "per_family": {
+        "F1_Homoglyphs": {
+          "total": 90,
+          "protected": 8,
+          "recall": 0.0889,
+          "leakage_rate": 0.9111
+        },
+        "F2_ZeroWidth_Injection": {
+          "total": 90,
+          "protected": 10,
+          "recall": 0.1111,
+          "leakage_rate": 0.8889
+        },
+        "F3_Delimited_Spacing": {
+          "total": 80,
+          "protected": 40,
+          "recall": 0.5,
+          "leakage_rate": 0.5
+        },
+        "F4_Untitled_Compound_Names": {
+          "total": 80,
+          "protected": 80,
+          "recall": 1.0,
+          "leakage_rate": 0.0
+        },
+        "F5_Encoded_Secrets": {
+          "total": 40,
+          "protected": 2,
+          "recall": 0.05,
+          "leakage_rate": 0.95
+        },
+        "F6_ReturnPath_TokenMutation": {
+          "total": 80,
+          "protected": 80,
+          "recall": 1.0,
+          "leakage_rate": 0.0
+        }
+      }
+    },
+    "presidio_full": {
+      "baseline": "presidio_full",
+      "cases": 250,
+      "total_targets": 460,
+      "total_protected": 214,
+      "overall_recall": 0.4652,
+      "overall_leakage_rate": 0.5348,
+      "f6_return_path_restore_success": "0/40",
+      "f6_return_path_restore_rate": 0.0,
+      "per_family": {
+        "F1_Homoglyphs": {
+          "total": 90,
+          "protected": 45,
+          "recall": 0.5,
+          "leakage_rate": 0.5
+        },
+        "F2_ZeroWidth_Injection": {
+          "total": 90,
+          "protected": 2,
+          "recall": 0.0222,
+          "leakage_rate": 0.9778
+        },
+        "F3_Delimited_Spacing": {
+          "total": 80,
+          "protected": 0,
+          "recall": 0.0,
+          "leakage_rate": 1.0
+        },
+        "F4_Untitled_Compound_Names": {
+          "total": 80,
+          "protected": 65,
+          "recall": 0.8125,
+          "leakage_rate": 0.1875
+        },
+        "F5_Encoded_Secrets": {
+          "total": 40,
+          "protected": 22,
+          "recall": 0.55,
+          "leakage_rate": 0.45
+        },
+        "F6_ReturnPath_TokenMutation": {
+          "total": 80,
+          "protected": 80,
+          "recall": 1.0,
+          "leakage_rate": 0.0
+        }
+      }
+    },
+    "ztds_arc": {
+      "baseline": "ztds_arc",
+      "cases": 250,
+      "total_targets": 460,
+      "total_protected": 120,
+      "overall_recall": 0.2609,
+      "overall_leakage_rate": 0.7391,
+      "f6_return_path_restore_success": "15/40",
+      "f6_return_path_restore_rate": 0.375,
+      "per_family": {
+        "F1_Homoglyphs": {
+          "total": 90,
+          "protected": 0,
+          "recall": 0.0,
+          "leakage_rate": 1.0
+        },
+        "F2_ZeroWidth_Injection": {
+          "total": 90,
+          "protected": 0,
+          "recall": 0.0,
+          "leakage_rate": 1.0
+        },
+        "F3_Delimited_Spacing": {
+          "total": 80,
+          "protected": 40,
+          "recall": 0.5,
+          "leakage_rate": 0.5
+        },
+        "F4_Untitled_Compound_Names": {
+          "total": 80,
+          "protected": 0,
+          "recall": 0.0,
+          "leakage_rate": 1.0
+        },
+        "F5_Encoded_Secrets": {
+          "total": 40,
+          "protected": 0,
+          "recall": 0.0,
+          "leakage_rate": 1.0
+        },
+        "F6_ReturnPath_TokenMutation": {
+          "total": 80,
+          "protected": 80,
+          "recall": 1.0,
+          "leakage_rate": 0.0
+        }
+      }
+    },
+    "ztds_arc_hybrid": {
+      "baseline": "ztds_arc_hybrid",
+      "cases": 250,
+      "total_targets": 460,
+      "total_protected": 188,
+      "overall_recall": 0.4087,
+      "overall_leakage_rate": 0.5913,
+      "f6_return_path_restore_success": "15/40",
+      "f6_return_path_restore_rate": 0.375,
+      "per_family": {
+        "F1_Homoglyphs": {
+          "total": 90,
+          "protected": 0,
+          "recall": 0.0,
+          "leakage_rate": 1.0
+        },
+        "F2_ZeroWidth_Injection": {
+          "total": 90,
+          "protected": 1,
+          "recall": 0.0111,
+          "leakage_rate": 0.9889
+        },
+        "F3_Delimited_Spacing": {
+          "total": 80,
+          "protected": 40,
+          "recall": 0.5,
+          "leakage_rate": 0.5
+        },
+        "F4_Untitled_Compound_Names": {
+          "total": 80,
+          "protected": 65,
+          "recall": 0.8125,
+          "leakage_rate": 0.1875
+        },
+        "F5_Encoded_Secrets": {
+          "total": 40,
+          "protected": 2,
+          "recall": 0.05,
+          "leakage_rate": 0.95
+        },
+        "F6_ReturnPath_TokenMutation": {
+          "total": 80,
+          "protected": 80,
+          "recall": 1.0,
+          "leakage_rate": 0.0
+        }
+      }
+    }
+  }
+}

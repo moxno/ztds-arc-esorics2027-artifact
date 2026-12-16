@@ -1,0 +1,8 @@
+baseline,classification_accuracy,qa_pre_restore_token_f1,qa_post_restore_token_f1,qa_post_restore_exact_match,summarization_rouge1,summarization_rouge2,summarization_rougeL,entity_restoration_rate,return_path_security
+no_protection,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Irreversible / None
+casper_default,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Irreversible / None
+casper_ner_pseudo,0.55,0.542,0.7778,0.2533,0.9997,0.9997,0.9997,1.0,Unattested Local Map
+has_label,0.6733,0.7309,0.7309,0.0,0.716,0.5815,0.716,0.6362,Irreversible / None
+fixed_redaction,1.0,0.8311,0.8311,0.0,0.9034,0.8422,0.9034,0.5923,Irreversible / None
+presidio_full,0.6033,0.5497,0.5497,0.0,0.6736,0.5339,0.6736,0.2923,Irreversible / None
+ztds_arc,1.0,0.5514,1.0,1.0,1.0,1.0,1.0,1.0,ARC P7-P8 Attested

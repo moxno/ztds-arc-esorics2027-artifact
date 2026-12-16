@@ -1,0 +1,111 @@
+ARC v1 Live Nitro P8 Cross-Context Differential
+
+Date: 2026-10-12
+Instance ID: i-00bd1054d6da46026
+Instance type: c6i.xlarge
+Private IP: 172.31.5.64
+Enclave CID: 16
+Allocation: 2 vCPU / 1600 MiB
+
+Repository HEAD before evidence commit:
+c898c1eafbbb6e991dd289c62c6e6ca3018160a2
+
+Live attack harness SHA-256:
+424dd662871e0f8bbd7ca75b3c58f3b1291530f4e8a674501e5990f75a17a6d4  experiments/arc-v1-nitro-e2e/live_cross_context_attack.py
+
+EIF SHA-256:
+77fa64b17fe13b8ae923f8bccc653ea6f2004ee61a094873444cb7048c2c7be0  testbed/arc-nitro/ztds-arc-nitro-site1.eif
+
+Attested ARC response key SHA-256:
+50774c2b285b00a33252fc90e18c648d142af829bc4c85a3d83347f0075f84ac  experiments/arc-v1-nitro-e2e/arc-attested-response-key.bin
+
+PCR policy:
+{
+  "EifVersion": 4,
+  "Measurements": {
+    "HashAlgorithm": "Sha512_48 { .. }",
+    "PCR0": "25a84418c08db171c7319bf4f5b3ebc57c89f102c2284464d96336cf9b86a7288e5e31f3b3035edf7e1604862a0cf071",
+    "PCR1": "4b4d5b3661b3efc12920900c80e126e4ce783c522de6c02a2a5bf7af3a2b9327b86776f188e4be1c1c404a129dbda493",
+    "PCR2": "e97964472bbaee99532cd9bac557dda2d424a26ea151887216c61102d168d9e0951c344850cb07c1eb864a9c3e0543f1"
+  },
+  "IsSigned": false,
+  "CheckCRC": true,
+  "ImageName": "ztds-arc-nitro-site1",
+  "ImageVersion": "645d5a8745893bad77a3cd2b3ef20085c41bafb3bbb0e6bd6c009cef0796d3ea",
+  "Metadata": {
+    "BuildTime": "2026-10-12T20:17:23.381900262+00:00",
+    "BuildTool": "nitro-cli",
+    "BuildToolVersion": "1.5.0",
+    "OperatingSystem": "Linux",
+    "KernelVersion": "4.14.256",
+    "DockerInfo": {
+      "Architecture": "amd64",
+      "Author": "",
+      "Comment": "buildkit.dockerfile.v0",
+      "Config": {
+        "ArgsEscaped": true,
+        "AttachStderr": false,
+        "AttachStdin": false,
+        "AttachStdout": false,
+        "Cmd": [
+          "python3",
+          "-u",
+          "/app/enclave_arc_app.py"
+        ],
+        "Domainname": "",
+        "Env": [
+          "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+        ],
+        "Hostname": "",
+        "Image": "",
+        "OpenStdin": false,
+        "StdinOnce": false,
+        "Tty": false,
+        "User": "",
+        "WorkingDir": "/app"
+      },
+      "Created": "2026-10-12T20:17:23.284910194Z",
+      "DockerVersion": "",
+      "GraphDriver": {
+        "Data": {
+          "LowerDir": "/var/lib/docker/overlay2/xrqf9guun707z6ft3j4ak89ma/diff:/var/lib/docker/overlay2/ervdp78g43lcjiit3nrr3qb3r/diff:/var/lib/docker/overlay2/1gojj9soofghffvru08lqkenk/diff:/var/lib/docker/overlay2/85hi7bk58vki5iq1jc2kmlolh/diff:/var/lib/docker/overlay2/p63j6waui1hgy4mazjjuuzauw/diff:/var/lib/docker/overlay2/uhkv1y9402x8qvb6j46jqrnzx/diff:/var/lib/docker/overlay2/dbb33018c59c1e398bc9a3e244a0540ccc4aabb8e8d086d9c6f7a3fe2d26fd42/diff",
+          "MergedDir": "/var/lib/docker/overlay2/oap6znpipn3k564qmw09soswf/merged",
+          "UpperDir": "/var/lib/docker/overlay2/oap6znpipn3k564qmw09soswf/diff",
+          "WorkDir": "/var/lib/docker/overlay2/oap6znpipn3k564qmw09soswf/work"
+        },
+        "Name": "overlay2"
+      },
+      "Id": "sha256:645d5a8745893bad77a3cd2b3ef20085c41bafb3bbb0e6bd6c009cef0796d3ea",
+      "Metadata": {
+        "LastTagTime": "2026-10-12T20:17:23.331297766Z"
+      },
+      "Os": "linux",
+      "Parent": "",
+      "RepoDigests": [],
+      "RepoTags": [
+        "ztds-arc-nitro-site1:latest"
+      ],
+      "RootFS": {
+        "Layers": [
+          "sha256:15359ed2cd0007850fba9da4a6df03e518706999ab4c06b97e775a94bee8061b",
+          "sha256:142a08b469a103e1edd09cd6748329c45c25fa7974c0e713d03f58c3bdf0aec3",
+          "sha256:a5f7de971d317b39757eff5c71d99bf0b7f324b7f2f42cbb4d2fc103d551c58c",
+          "sha256:4880b0b18a4eb45db0ff43549a6e168e24462a052ed252bd26ea2fc2534150f4",
+          "sha256:4c175bf274b49000443d33149fc978cfc8bda8adb5bac82d9300373499447fd3",
+          "sha256:a2ab20ff0665d3c991137c40c6682251967083143937280555fd6e7676c1deb9",
+          "sha256:dc534f0b3e1a7834fbd7d190e45f48e35ce48bce4eab0ae9391da7f4767e3bb2",
+          "sha256:d708a61f05ae8445a39010eed99cbc378339dec156ad602762b96b5312e7d885"
+        ],
+        "Type": "layers"
+      },
+      "Size": 179809604
+    }
+  }
+}
+
+Observed live differential result:
+Current-style context confusion: True
+ARC explicit rejection: True
+ARC decision: REJECT_REQUEST_ID_MISMATCH
+Bob mapping accessed: False
+LIVE P8 DIFFERENTIAL: PASS

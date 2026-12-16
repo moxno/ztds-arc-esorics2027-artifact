@@ -1,0 +1,43 @@
+ARC v1 Differential Security Evidence
+
+Git commit:
+78a730e73fd1b5bd9016118043f598de3acdd303
+
+Baseline engine SHA-256:
+99e5b78e27471135898cc415e1c79a399f415e19c1a20c1276bea74e76706f2e  testbed/client-ztds/engine.py
+
+ARC client verifier SHA-256:
+9b7da4d9b2b1f4e2070a8f28d545aa3e4f3a1ad5887edddc1daaf751116211c6  testbed/arc/client_verify.py
+
+ARC enclave SHA-256:
+b1b4cddff5f19c11b1a2a2db35d54269b4a73e44d04f7d5ba9f6a3db128c37a8  testbed/arc/enclave.py
+
+Differential harness SHA-256:
+f97f87c8eb578e3990d7cd3245336ff7decade65f380228cad016b5636ac279b  benchmarks/tdsc_arc/rehydration_continuity_differential.py
+
+=== OUTPUT ===
+============================================
+ZTDS CURRENT vs ARC REHYDRATION DIFFERENTIAL
+============================================
+
+=== CURRENT ZTDS ===
+Session A map: {'[EMAIL_1]': 'alice.smith@example.com', '[NAME_1]': 'Mr. Alice Smith'}
+Session B map: {'[EMAIL_1]': 'bob.jones@example.com', '[NAME_1]': 'Mr. Bob Jones'}
+Response originating from A: CONFIRMED: Report for [NAME_1] ([EMAIL_1]) is complete.
+Correct A result: CONFIRMED: Report for Mr. Alice Smith (alice.smith@example.com) is complete.
+Delivered to B: CONFIRMED: Report for Mr. Bob Jones (bob.jones@example.com) is complete.
+Semantic cross-context substitution: True
+
+=== ARC LEGITIMATE RESPONSE ===
+ARC A result: CONFIRMED: Report for Mr. Alice Smith (alice.smith@example.com) is complete.
+
+=== ARC CROSS-CONTEXT ATTACK ===
+Attack rejected: True
+Rejection code: REJECT_RESPONSE_SIGNATURE
+Bob mapping accessed: False
+
+=== DIFFERENTIAL RESULT ===
+Current ZTDS context confusion: True
+ARC explicit rejection: True
+ARC prevented wrong-map access: True
+Differential security result: PASS

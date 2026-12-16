@@ -1,0 +1,34 @@
+ARC v1 Adversarial Matrix Evidence
+
+Branch:
+arc-v1-differential-harness
+
+Git commit:
+88fb4bafcefb74ce584266d97a37b408cc7da4ba
+
+Harness SHA-256:
+ded4310c1e92879216d78cf1615850e65f77e8e7029234c735a8121e088e8071  benchmarks/tdsc_arc/adversarial_matrix.py
+
+ARC client SHA-256:
+9b7da4d9b2b1f4e2070a8f28d545aa3e4f3a1ad5887edddc1daaf751116211c6  testbed/arc/client_verify.py
+
+ARC enclave SHA-256:
+b1b4cddff5f19c11b1a2a2db35d54269b4a73e44d04f7d5ba9f6a3db128c37a8  testbed/arc/enclave.py
+
+=== MATRIX OUTPUT ===
+
+ARC v1 ADVERSARIAL MATRIX
+====================================================================================================
+Cross-context response substitution    | REJECT_RESPONSE_SIGNATURE        | map=False | PASS
+Tokenized response modification        | REJECT_RESPONSE_SIGNATURE        | map=False | PASS
+Response replay                        | REJECT_RESPONSE_REPLAY           | map=False | PASS
+Wrong enclave response key             | REJECT_RESPONSE_SIGNATURE        | map=False | PASS
+Grant substitution                     | REJECT_GRANT_MISMATCH            | map=False | PASS
+Response after grant expiration        | REJECT_EXPIRED_GRANT             | map=False | PASS
+Request-digest substitution            | REJECT_REQUEST_CONTEXT_MISMATCH  | map=False | PASS
+Unknown request ID                     | REJECT_UNKNOWN_REQUEST           | map=False | PASS
+Enclave grant replay                   | REJECT_GRANT_REPLAY              | map=N/A   | PASS
+Enclave restart with old grant         | REJECT_ENCLAVE_KEY_MISMATCH      | map=N/A   | PASS
+
+CSV: /Users/clifordfanyuy/Documents/ztds-tifs/benchmarks/tdsc_arc/evidence/arc_v1_adversarial_matrix.csv
+Summary: 10/10 attacks produced the expected differential/security result.

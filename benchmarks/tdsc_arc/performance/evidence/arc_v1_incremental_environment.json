@@ -1,0 +1,21 @@
+{
+  "arc": "same Day-6 control path plus ARC request/grant/response enforcement",
+  "baseline": "Day-6 issue + authorize + ordinary rehydration",
+  "benchmark_scope": "local differential microbenchmark using real Day-6 AuthorizationSession; not live Nitro",
+  "cbor2": "unknown",
+  "cryptography": "36.0.1",
+  "day6_authorization_source": "/Users/clifordfanyuy/Documents/ztds-tifs/experiments/day6-request-policy-binding/authorization_session.py",
+  "machine": "arm64",
+  "payload_sizes": {
+    "16KiB": 16384,
+    "1KiB": 1024,
+    "4KiB": 4096,
+    "64KiB": 65536
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "return_track": "ARC enclave grant verification/execution/response signing + client response verification + rehydration",
+  "trials_per_size": 1000,
+  "warmup_per_size": 100
+}

@@ -1,0 +1,123 @@
+ARC v1 Matched Live Nitro Replication — AMD c6a
+
+Date: 2026-10-12
+Instance ID: i-08fac60a9ffbb056e
+Instance type: c6a.xlarge
+Private IP: 172.31.9.214
+CPU: AMD EPYC 7R13
+Host vCPUs: 4
+Enclave allocation: 2 vCPU / 1600 MiB
+
+Frozen experiment source:
+81bc44b49c0079bfcc970f26fa89866a738d93e8
+
+Byte-identical performance EIF:
+f5f5b2556f000b8db5e8b2d48db20066e50eb74db7b8369e287029618f84e53b  testbed/arc-nitro/ztds-arc-perf-c6i.eif
+
+Verifier public key:
+67eebb15d74803df7f8b87870147c0a19e4d6fc019115cc8cc056549d52305a5  testbed/arc-nitro/verifier_public_key.bin
+
+EIF measurements:
+{
+  "EifVersion": 4,
+  "Measurements": {
+    "HashAlgorithm": "Sha512_48 { .. }",
+    "PCR0": "17cffa7e7a6241b448d3d9398f71fed516668b5076be22468307450256f0bd689843b4afc4b6550a2c9fdac620f9f5a2",
+    "PCR1": "4b4d5b3661b3efc12920900c80e126e4ce783c522de6c02a2a5bf7af3a2b9327b86776f188e4be1c1c404a129dbda493",
+    "PCR2": "be270d23fdb531402f7a5c5f529e90767bf04097c3acd04af0d13e0ceca1894a5babe10a99156097859a70e2dc53b3b1"
+  },
+  "IsSigned": false,
+  "CheckCRC": true,
+  "ImageName": "ztds-arc-perf-c6i",
+  "ImageVersion": "1014ac8e63b7b6ab3387cf7134ee7901ae7e0694ed17c0ead4f202495cab4402",
+  "Metadata": {
+    "BuildTime": "2026-10-13T00:55:50.235634801+00:00",
+    "BuildTool": "nitro-cli",
+    "BuildToolVersion": "1.5.0",
+    "OperatingSystem": "Linux",
+    "KernelVersion": "4.14.256",
+    "DockerInfo": {
+      "Architecture": "amd64",
+      "Author": "",
+      "Comment": "buildkit.dockerfile.v0",
+      "Config": {
+        "ArgsEscaped": true,
+        "AttachStderr": false,
+        "AttachStdin": false,
+        "AttachStdout": false,
+        "Cmd": [
+          "python3",
+          "-u",
+          "/app/enclave_arc_perf_app.py"
+        ],
+        "Domainname": "",
+        "Env": [
+          "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+        ],
+        "Hostname": "",
+        "Image": "",
+        "OpenStdin": false,
+        "StdinOnce": false,
+        "Tty": false,
+        "User": "",
+        "WorkingDir": "/app"
+      },
+      "Created": "2026-10-13T00:55:50.155970103Z",
+      "DockerVersion": "",
+      "GraphDriver": {
+        "Data": {
+          "LowerDir": "/var/lib/docker/overlay2/xrqf9guun707z6ft3j4ak89ma/diff:/var/lib/docker/overlay2/ervdp78g43lcjiit3nrr3qb3r/diff:/var/lib/docker/overlay2/1gojj9soofghffvru08lqkenk/diff:/var/lib/docker/overlay2/85hi7bk58vki5iq1jc2kmlolh/diff:/var/lib/docker/overlay2/p63j6waui1hgy4mazjjuuzauw/diff:/var/lib/docker/overlay2/uhkv1y9402x8qvb6j46jqrnzx/diff:/var/lib/docker/overlay2/dbb33018c59c1e398bc9a3e244a0540ccc4aabb8e8d086d9c6f7a3fe2d26fd42/diff",
+          "MergedDir": "/var/lib/docker/overlay2/n8nn384v7njko82p7e9yo0hzk/merged",
+          "UpperDir": "/var/lib/docker/overlay2/n8nn384v7njko82p7e9yo0hzk/diff",
+          "WorkDir": "/var/lib/docker/overlay2/n8nn384v7njko82p7e9yo0hzk/work"
+        },
+        "Name": "overlay2"
+      },
+      "Id": "sha256:1014ac8e63b7b6ab3387cf7134ee7901ae7e0694ed17c0ead4f202495cab4402",
+      "Metadata": {
+        "LastTagTime": "2026-10-13T00:55:50.187932919Z"
+      },
+      "Os": "linux",
+      "Parent": "",
+      "RepoDigests": [],
+      "RepoTags": [
+        "ztds-arc-perf-c6i:latest"
+      ],
+      "RootFS": {
+        "Layers": [
+          "sha256:15359ed2cd0007850fba9da4a6df03e518706999ab4c06b97e775a94bee8061b",
+          "sha256:142a08b469a103e1edd09cd6748329c45c25fa7974c0e713d03f58c3bdf0aec3",
+          "sha256:a5f7de971d317b39757eff5c71d99bf0b7f324b7f2f42cbb4d2fc103d551c58c",
+          "sha256:4880b0b18a4eb45db0ff43549a6e168e24462a052ed252bd26ea2fc2534150f4",
+          "sha256:4c175bf274b49000443d33149fc978cfc8bda8adb5bac82d9300373499447fd3",
+          "sha256:a2ab20ff0665d3c991137c40c6682251967083143937280555fd6e7676c1deb9",
+          "sha256:dc534f0b3e1a7834fbd7d190e45f48e35ce48bce4eab0ae9391da7f4767e3bb2",
+          "sha256:a310d13c100409722e25c526ce2bfd6dd08a608c5052c28b98c29bae75ca1bcf"
+        ],
+        "Type": "layers"
+      },
+      "Size": 179810247
+    }
+  }
+}
+
+AMD matched latency:
+size,payload_bytes,baseline_mean_ms,baseline_p95_ms,baseline_p99_ms,arc_mean_ms,arc_p95_ms,arc_p99_ms,incremental_mean_ms,incremental_p95_ms,incremental_pct
+1KiB,1024,0.36946412,0.40939844999999997,0.42058290000000004,0.87993442,0.95953,1.0100085,0.5104703,0.59783205,138.1650537540695
+4KiB,4096,0.40895402000000003,0.44754605,0.4649337100000003,0.93545422,1.0161945,1.0339448100000004,0.5265002,0.5975729500000001,128.7431286284947
+16KiB,16384,0.53110049,0.591009,0.6330162100000004,1.07302192,1.13778,1.1692900000000002,0.54192143,0.621049,102.0374562260336
+64KiB,65536,1.07992721,1.193455,1.2221807,1.77747744,1.8762815,1.9329114000000003,0.6975502299999999,0.8101315499999999,64.59233766320233
+
+AMD matched throughput:
+size,payload_bytes,baseline_ops_per_sec,arc_ops_per_sec,throughput_reduction_pct,baseline_mean_latency_ms,arc_mean_latency_ms,incremental_latency_ms,baseline_total_errors,arc_total_errors
+1KiB,1024,2972.4865039568163,1177.0074306007837,60.40327082952223,0.33487405236494605,0.844966599489413,0.5100925471244669,0,0
+4KiB,4096,2619.768006571245,1093.7017257295008,58.2519626552376,0.38013447936867406,0.9097418809195459,0.5296074015508718,0,0
+16KiB,16384,1826.2778155399542,945.9430860713217,48.203768450658984,0.5461422123679162,1.052344416339947,0.5062022039720308,0,0
+64KiB,65536,898.615794272244,560.7562971060129,37.59776973871811,1.1110385876826248,1.7781538146467788,0.667115226964154,0,0
+
+Intel-vs-AMD comparison:
+size,intel_baseline_mean_ms,amd_baseline_mean_ms,intel_arc_mean_ms,amd_arc_mean_ms,intel_incremental_ms,amd_incremental_ms,amd_vs_intel_incremental_pct,intel_baseline_ops_per_sec,amd_baseline_ops_per_sec,intel_arc_ops_per_sec,amd_arc_ops_per_sec,amd_vs_intel_arc_ops_pct,intel_throughput_reduction_pct,amd_throughput_reduction_pct
+1KiB,0.29563314,0.36946412,0.79484831,0.87993442,0.49921517,0.5104703,2.2545649003414825,3602.049805848336,2972.4865039568163,1294.255927812874,1177.0074306007837,-9.059143148776238,64.06890527411633,60.40327082952223
+4KiB,0.32511232,0.40895402000000003,0.8174077399999999,0.93545422,0.49229542,0.5265002,6.948019138589578,3040.644563748921,2619.768006571245,1217.5435908441605,1093.7017257295008,-10.171452262238612,59.957714053134616,58.2519626552376
+16KiB,0.49199635999999997,0.53110049,1.01985175,1.07302192,0.52785539,0.54192143,2.664752556566685,1949.329997037164,1826.2778155399542,979.2549666414945,945.9430860713217,-3.401757632582769,49.76453611600453,48.203768450658984
+64KiB,1.10441823,1.07992721,1.79686638,1.77747744,0.69244815,0.6975502299999999,0.7368176230956536,914.1598190466586,898.615794272244,545.6170608399538,560.7562971060129,2.7746999411552453,40.31491545876996,37.59776973871811

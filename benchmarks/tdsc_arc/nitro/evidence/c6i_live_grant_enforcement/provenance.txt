@@ -1,0 +1,24 @@
+ARC v1 Live Nitro Grant Enforcement
+
+Instance: i-00bd1054d6da46026
+Instance type: c6i.xlarge
+Enclave CID: 16
+Allocation: 2 vCPU / 1600 MiB
+
+Git commit:
+c898c1eafbbb6e991dd289c62c6e6ca3018160a2
+
+EIF SHA-256:
+77fa64b17fe13b8ae923f8bccc653ea6f2004ee61a094873444cb7048c2c7be0  testbed/arc-nitro/ztds-arc-nitro-site1.eif
+
+Trusted enclave key:
+50774c2b285b00a33252fc90e18c648d142af829bc4c85a3d83347f0075f84ac  experiments/arc-v1-nitro-e2e/arc-attested-response-key.bin
+
+Result:
+LIVE ARC GRANT VALIDATION: PASS
+LIVE ARC RESPONSE SIGNATURE: PASS
+rid=live-arc-request-001
+grant_id=live-arc-grant-001
+response_seq=0
+Dreq=d41496954d38d96b4c8b18542d04232a1e629e2e7bacc24b67230dd23d0db1bc
+signature_bytes=64

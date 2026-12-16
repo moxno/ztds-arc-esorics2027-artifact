@@ -1,0 +1,190 @@
+# ProVerif Live Verification Output
+# Timestamp (UTC): 2026-12-16T10:21:37Z
+# Command: /Users/ilya/.local/bin/proverif formal_verification/ztds_arc.pv
+# Version: Proverif 2.05. Cryptographic protocol verifier, by Bruno Blanchet, Vincent Cheval, and Marc Sylvestre
+
+Process 0 (that is, the initial process):
+{1}new skV: skey;
+{2}new skNitro: skey;
+{3}let pkV: pkey = pk(skV) in
+{4}let pkNitro: pkey = pk(skNitro) in
+{5}out(net, (pkV,pkNitro));
+{6}new qt_sample: bitstring;
+(
+    {7}!
+    {8}let qt: bitstring = qt_sample in
+    {9}let expectedSite: bitstring = SITE_1 in
+    {10}let expectedPol: policy_t = POL_V2 in
+    {11}new rid: rid_t;
+    {12}new cnonce: bitstring;
+    {13}let dreq: digest = H((qt,rid,cnonce,expectedSite,expectedPol)) in
+    {14}out(net, (rid,cnonce,qt,dreq,expectedSite,expectedPol));
+    {15}in(net, tau_s: bitstring);
+    {16}let (g_id: gid_t,g_rid: rid_t,g_dreq: digest,g_pkE: pkey,g_site: bitstring,g_pol: policy_t,g_pcr: pcr) = verify(tau_s,pkV) in
+    {17}if ((g_rid = rid) && ((g_dreq = dreq) && ((g_site = expectedSite) && ((g_pol = expectedPol) && (g_pcr = PCR_APPROVED))))) then
+    {18}in(net, (rt: bitstring,r_rid: rid_t,r_gid: gid_t,r_dreq: digest,sigE: bitstring));
+    {19}let (s_rt: bitstring,s_rid: rid_t,s_dreq: digest,s_gid: gid_t,s_seq: bitstring) = verify(sigE,g_pkE) in
+    {20}if ((r_rid = rid) && ((r_gid = g_id) && ((r_dreq = dreq) && ((s_rt = rt) && ((s_rid = rid) && ((s_dreq = dreq) && ((s_gid = g_id) && (s_seq = SEQ_0)))))))) then
+    {21}event RehydrateAccepted(rt,rid,g_id,dreq,g_pkE,expectedSite,expectedPol);
+    {22}event MapDereferenced(rid,g_id,dreq,g_pkE,expectedSite,expectedPol,local_map_secret)
+) | (
+    {23}!
+    {24}let skV_1: skey = skV in
+    {25}let site: bitstring = SITE_1 in
+    {26}new nonceE: bitstring;
+    {27}out(net, (nonceE,site));
+    {28}in(net, (attestDoc: bitstring,evSite: bitstring));
+    {29}let (ev_pkE: pkey,ev_pcr: pcr,ev_nonce: bitstring,doc_site: bitstring) = verify(attestDoc,pkNitro) in
+    {30}if ((ev_pcr = PCR_APPROVED) && ((ev_nonce = nonceE) && ((doc_site = site) && (evSite = site)))) then
+    {31}event EnclaveAttested(ev_pkE,ev_pcr,site);
+    {32}in(net, (rid_1: rid_t,cnonce_1: bitstring,qt_1: bitstring,dreq_1: digest,reqSite: bitstring,reqPol: policy_t));
+    {33}if ((dreq_1 = H((qt_1,rid_1,cnonce_1,reqSite,reqPol))) && ((reqSite = site) && (reqPol = POL_V2))) then
+    {34}new gid: gid_t;
+    {35}let grantPayload: bitstring = (gid,rid_1,dreq_1,ev_pkE,site,reqPol,ev_pcr) in
+    {36}let tau_s_1: bitstring = sign(grantPayload,skV_1) in
+    {37}event DispatchAuthorized(rid_1,gid,dreq_1,ev_pkE,site,reqPol);
+    {38}out(net, tau_s_1)
+) | (
+    {39}!
+    {40}let skNitro_1: skey = skNitro in
+    {41}let site_1: bitstring = SITE_1 in
+    {42}in(net, (nonceE_1: bitstring,chSite: bitstring));
+    {43}if (chSite = site_1) then
+    {44}new skE: skey;
+    {45}let pkE: pkey = pk(skE) in
+    {46}let attestDoc_1: bitstring = sign((pkE,PCR_APPROVED,nonceE_1,site_1),skNitro_1) in
+    {47}out(net, (attestDoc_1,site_1));
+    {48}in(net, (tau_s_2: bitstring,qt_2: bitstring,cnonce_2: bitstring,rt_1: bitstring));
+    {49}let (g_id_1: gid_t,g_rid_1: rid_t,g_dreq_1: digest,g_pkE_1: pkey,g_site_1: bitstring,g_pol_1: policy_t,g_pcr_1: pcr) = verify(tau_s_2,pkV) in
+    {50}if ((g_pkE_1 = pkE) && ((g_site_1 = site_1) && ((g_pcr_1 = PCR_APPROVED) && (g_dreq_1 = H((qt_2,g_rid_1,cnonce_2,g_site_1,g_pol_1)))))) then
+    {51}event EnclaveSignedResp(rt_1,g_rid_1,g_id_1,g_dreq_1,pkE);
+    {52}let sigE_1: bitstring = sign((rt_1,g_rid_1,g_dreq_1,g_id_1,SEQ_0),skE) in
+    {53}out(net, (rt_1,g_rid_1,g_id_1,g_dreq_1,sigE_1))
+)
+
+--  Process 1 (that is, process 0, with let moved downwards):
+{1}new skV: skey;
+{2}new skNitro: skey;
+{4}let pkNitro: pkey = pk(skNitro) in
+{3}let pkV: pkey = pk(skV) in
+{5}out(net, (pkV,pkNitro));
+{6}new qt_sample: bitstring;
+(
+    {7}!
+    {11}new rid: rid_t;
+    {12}new cnonce: bitstring;
+    {10}let expectedPol: policy_t = POL_V2 in
+    {9}let expectedSite: bitstring = SITE_1 in
+    {8}let qt: bitstring = qt_sample in
+    {13}let dreq: digest = H((qt,rid,cnonce,expectedSite,expectedPol)) in
+    {14}out(net, (rid,cnonce,qt,dreq,expectedSite,expectedPol));
+    {15}in(net, tau_s: bitstring);
+    {16}let (g_id: gid_t,g_rid: rid_t,g_dreq: digest,g_pkE: pkey,g_site: bitstring,g_pol: policy_t,g_pcr: pcr) = verify(tau_s,pkV) in
+    {17}if ((g_rid = rid) && ((g_dreq = dreq) && ((g_site = expectedSite) && ((g_pol = expectedPol) && (g_pcr = PCR_APPROVED))))) then
+    {18}in(net, (rt: bitstring,r_rid: rid_t,r_gid: gid_t,r_dreq: digest,sigE: bitstring));
+    {19}let (s_rt: bitstring,s_rid: rid_t,s_dreq: digest,s_gid: gid_t,s_seq: bitstring) = verify(sigE,g_pkE) in
+    {20}if ((r_rid = rid) && ((r_gid = g_id) && ((r_dreq = dreq) && ((s_rt = rt) && ((s_rid = rid) && ((s_dreq = dreq) && ((s_gid = g_id) && (s_seq = SEQ_0)))))))) then
+    {21}event RehydrateAccepted(rt,rid,g_id,dreq,g_pkE,expectedSite,expectedPol);
+    {22}event MapDereferenced(rid,g_id,dreq,g_pkE,expectedSite,expectedPol,local_map_secret)
+) | (
+    {23}!
+    {26}new nonceE: bitstring;
+    {25}let site: bitstring = SITE_1 in
+    {27}out(net, (nonceE,site));
+    {28}in(net, (attestDoc: bitstring,evSite: bitstring));
+    {29}let (ev_pkE: pkey,ev_pcr: pcr,ev_nonce: bitstring,doc_site: bitstring) = verify(attestDoc,pkNitro) in
+    {30}if ((ev_pcr = PCR_APPROVED) && ((ev_nonce = nonceE) && ((doc_site = site) && (evSite = site)))) then
+    {31}event EnclaveAttested(ev_pkE,ev_pcr,site);
+    {32}in(net, (rid_1: rid_t,cnonce_1: bitstring,qt_1: bitstring,dreq_1: digest,reqSite: bitstring,reqPol: policy_t));
+    {33}if ((dreq_1 = H((qt_1,rid_1,cnonce_1,reqSite,reqPol))) && ((reqSite = site) && (reqPol = POL_V2))) then
+    {34}new gid: gid_t;
+    {37}event DispatchAuthorized(rid_1,gid,dreq_1,ev_pkE,site,reqPol);
+    {35}let grantPayload: bitstring = (gid,rid_1,dreq_1,ev_pkE,site,reqPol,ev_pcr) in
+    {24}let skV_1: skey = skV in
+    {36}let tau_s_1: bitstring = sign(grantPayload,skV_1) in
+    {38}out(net, tau_s_1)
+) | (
+    {39}!
+    {42}in(net, (nonceE_1: bitstring,chSite: bitstring));
+    {41}let site_1: bitstring = SITE_1 in
+    {43}if (chSite = site_1) then
+    {44}new skE: skey;
+    {45}let pkE: pkey = pk(skE) in
+    {40}let skNitro_1: skey = skNitro in
+    {46}let attestDoc_1: bitstring = sign((pkE,PCR_APPROVED,nonceE_1,site_1),skNitro_1) in
+    {47}out(net, (attestDoc_1,site_1));
+    {48}in(net, (tau_s_2: bitstring,qt_2: bitstring,cnonce_2: bitstring,rt_1: bitstring));
+    {49}let (g_id_1: gid_t,g_rid_1: rid_t,g_dreq_1: digest,g_pkE_1: pkey,g_site_1: bitstring,g_pol_1: policy_t,g_pcr_1: pcr) = verify(tau_s_2,pkV) in
+    {50}if ((g_pkE_1 = pkE) && ((g_site_1 = site_1) && ((g_pcr_1 = PCR_APPROVED) && (g_dreq_1 = H((qt_2,g_rid_1,cnonce_2,g_site_1,g_pol_1)))))) then
+    {51}event EnclaveSignedResp(rt_1,g_rid_1,g_id_1,g_dreq_1,pkE);
+    {52}let sigE_1: bitstring = sign((rt_1,g_rid_1,g_dreq_1,g_id_1,SEQ_0),skE) in
+    {53}out(net, (rt_1,g_rid_1,g_id_1,g_dreq_1,sigE_1))
+)
+
+-- Query not attacker(local_map_secret[]) in process 1.
+Translating the process into Horn clauses...
+Completing...
+Starting query not attacker(local_map_secret[])
+RESULT not attacker(local_map_secret[]) is true.
+-- Query inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+Starting query inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol))
+goal reachable: attacker(rt_2) && b-inj-event(DispatchAuthorized(rid_2,gid_1,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2),@occ37_1) -> inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2),@occ21_1)
+The 1st hypothesis occurs before the conclusion.
+The 2nd hypothesis occurs strictly before the conclusion.
+Abbreviations:
+rid_2 = rid[!1 = @sid]
+cnonce_3 = cnonce[!1 = @sid]
+nonceE_2 = nonceE[!1 = @sid_1]
+skE_1 = skE[chSite = SITE_1,nonceE_1 = nonceE_2,!1 = @sid_2]
+gid_1 = gid[reqPol = POL_V2,reqSite = SITE_1,dreq_1 = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),qt_1 = qt_sample[],cnonce_1 = cnonce_3,rid_1 = rid_2,evSite = SITE_1,attestDoc = sign((pk(skE_1),PCR_APPROVED,nonceE_2,SITE_1),skNitro[]),!1 = @sid_1]
+@occ21_1 = @occ21[sigE = sign((rt_2,rid_2,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),gid_1,SEQ_0),skE_1),r_dreq = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),r_gid = gid_1,r_rid = rid_2,rt = rt_2,tau_s = sign((gid_1,rid_2,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2,PCR_APPROVED),skV[]),!1 = @sid]
+@occ37_1 = @occ37[reqPol = POL_V2,reqSite = SITE_1,dreq_1 = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),qt_1 = qt_sample[],cnonce_1 = cnonce_3,rid_1 = rid_2,evSite = SITE_1,attestDoc = sign((pk(skE_1),PCR_APPROVED,nonceE_2,SITE_1),skNitro[]),!1 = @sid_1]
+RESULT inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) is true.
+-- Query inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(EnclaveSignedResp(rt_2,rid_2,gid_1,dreq_2,pkE_1)) && event(EnclaveAttested(pkE_1,PCR_APPROVED,site_2)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+Starting query inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(EnclaveSignedResp(rt_2,rid_2,gid_1,dreq_2,pkE_1)) && event(EnclaveAttested(pkE_1,PCR_APPROVED,site_2))
+goal reachable: b-inj-event(EnclaveSignedResp(rt_2,rid_2,gid_1,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1)),@occ51_1) && attacker(rt_2) && b-event(EnclaveAttested(pk(skE_1),PCR_APPROVED,SITE_1)) -> inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2),@occ21_2)
+The 1st, 3rd hypotheses occur strictly before the conclusion.
+The 2nd hypothesis occurs before the conclusion.
+Abbreviations:
+rid_2 = rid[!1 = @sid]
+cnonce_3 = cnonce[!1 = @sid]
+nonceE_2 = nonceE[!1 = @sid_1]
+skE_1 = skE[chSite = SITE_1,nonceE_1 = nonceE_2,!1 = @sid_2]
+gid_1 = gid[reqPol = POL_V2,reqSite = SITE_1,dreq_1 = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),qt_1 = qt_sample[],cnonce_1 = cnonce_3,rid_1 = rid_2,evSite = SITE_1,attestDoc = sign((pk(skE_1),PCR_APPROVED,nonceE_2,SITE_1),skNitro[]),!1 = @sid_1]
+@occ21_2 = @occ21_1[sigE = sign((rt_2,rid_2,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),gid_1,SEQ_0),skE_1),r_dreq = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),r_gid = gid_1,r_rid = rid_2,rt = rt_2,tau_s = sign((gid_1,rid_2,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2,PCR_APPROVED),skV[]),!1 = @sid]
+@occ51_1 = @occ51[rt_1 = rt_2,cnonce_2 = cnonce_3,qt_2 = qt_sample[],tau_s_2 = sign((gid_1,rid_2,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2,PCR_APPROVED),skV[]),chSite = SITE_1,nonceE_1 = nonceE_2,!1 = @sid_2]
+RESULT inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(EnclaveSignedResp(rt_2,rid_2,gid_1,dreq_2,pkE_1)) && event(EnclaveAttested(pkE_1,PCR_APPROVED,site_2)) is true.
+-- Query inj-event(MapDereferenced(rid_2,gid_1,dreq_2,pkE_1,site_2,pol,local_map_secret[])) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+Starting query inj-event(MapDereferenced(rid_2,gid_1,dreq_2,pkE_1,site_2,pol,local_map_secret[])) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol))
+goal reachable: attacker(s_rt_1) && b-inj-event(DispatchAuthorized(rid_2,gid_1,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2),@occ37_2) -> inj-event(MapDereferenced(rid_2,gid_1,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2,local_map_secret[]),@occ22_1)
+The 1st hypothesis occurs before the conclusion.
+The 2nd hypothesis occurs strictly before the conclusion.
+Abbreviations:
+rid_2 = rid[!1 = @sid]
+cnonce_3 = cnonce[!1 = @sid]
+nonceE_2 = nonceE[!1 = @sid_1]
+skE_1 = skE[chSite = SITE_1,nonceE_1 = nonceE_2,!1 = @sid_2]
+gid_1 = gid[reqPol = POL_V2,reqSite = SITE_1,dreq_1 = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),qt_1 = qt_sample[],cnonce_1 = cnonce_3,rid_1 = rid_2,evSite = SITE_1,attestDoc = sign((pk(skE_1),PCR_APPROVED,nonceE_2,SITE_1),skNitro[]),!1 = @sid_1]
+@occ22_1 = @occ22[sigE = sign((s_rt_1,rid_2,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),gid_1,SEQ_0),skE_1),r_dreq = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),r_gid = gid_1,r_rid = rid_2,rt = s_rt_1,tau_s = sign((gid_1,rid_2,H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),pk(skE_1),SITE_1,POL_V2,PCR_APPROVED),skV[]),!1 = @sid]
+@occ37_2 = @occ37_1[reqPol = POL_V2,reqSite = SITE_1,dreq_1 = H((qt_sample[],rid_2,cnonce_3,SITE_1,POL_V2)),qt_1 = qt_sample[],cnonce_1 = cnonce_3,rid_1 = rid_2,evSite = SITE_1,attestDoc = sign((pk(skE_1),PCR_APPROVED,nonceE_2,SITE_1),skNitro[]),!1 = @sid_1]
+RESULT inj-event(MapDereferenced(rid_2,gid_1,dreq_2,pkE_1,site_2,pol,local_map_secret[])) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) is true.
+
+--------------------------------------------------------------
+Verification summary:
+
+Query not attacker(local_map_secret[]) is true.
+
+Query inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) is true.
+
+Query inj-event(RehydrateAccepted(rt_2,rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) ==> inj-event(EnclaveSignedResp(rt_2,rid_2,gid_1,dreq_2,pkE_1)) && event(EnclaveAttested(pkE_1,PCR_APPROVED,site_2)) is true.
+
+Query inj-event(MapDereferenced(rid_2,gid_1,dreq_2,pkE_1,site_2,pol,local_map_secret[])) ==> inj-event(DispatchAuthorized(rid_2,gid_1,dreq_2,pkE_1,site_2,pol)) is true.
+
+--------------------------------------------------------------
+

@@ -1,0 +1,90 @@
+{
+  "created_utc": "2026-11-02T14:09:34.448424+00:00",
+  "documents": 300,
+  "results": {
+    "no_protection": {
+      "baseline": "no_protection",
+      "classification_accuracy": 1.0,
+      "qa_pre_restore_token_f1": 1.0,
+      "qa_post_restore_token_f1": 1.0,
+      "qa_post_restore_exact_match": 1.0,
+      "summarization_rouge1": 1.0,
+      "summarization_rouge2": 1.0,
+      "summarization_rougeL": 1.0,
+      "entity_restoration_rate": 1.0,
+      "return_path_security": "Irreversible / None"
+    },
+    "casper_default": {
+      "baseline": "casper_default",
+      "classification_accuracy": 1.0,
+      "qa_pre_restore_token_f1": 1.0,
+      "qa_post_restore_token_f1": 1.0,
+      "qa_post_restore_exact_match": 1.0,
+      "summarization_rouge1": 1.0,
+      "summarization_rouge2": 1.0,
+      "summarization_rougeL": 1.0,
+      "entity_restoration_rate": 1.0,
+      "return_path_security": "Irreversible / None"
+    },
+    "casper_ner_pseudo": {
+      "baseline": "casper_ner_pseudo",
+      "classification_accuracy": 0.55,
+      "qa_pre_restore_token_f1": 0.542,
+      "qa_post_restore_token_f1": 0.7778,
+      "qa_post_restore_exact_match": 0.2533,
+      "summarization_rouge1": 0.9997,
+      "summarization_rouge2": 0.9997,
+      "summarization_rougeL": 0.9997,
+      "entity_restoration_rate": 1.0,
+      "return_path_security": "Unattested Local Map"
+    },
+    "has_label": {
+      "baseline": "has_label",
+      "classification_accuracy": 0.6733,
+      "qa_pre_restore_token_f1": 0.7309,
+      "qa_post_restore_token_f1": 0.7309,
+      "qa_post_restore_exact_match": 0.0,
+      "summarization_rouge1": 0.716,
+      "summarization_rouge2": 0.5815,
+      "summarization_rougeL": 0.716,
+      "entity_restoration_rate": 0.6362,
+      "return_path_security": "Irreversible / None"
+    },
+    "fixed_redaction": {
+      "baseline": "fixed_redaction",
+      "classification_accuracy": 1.0,
+      "qa_pre_restore_token_f1": 0.8311,
+      "qa_post_restore_token_f1": 0.8311,
+      "qa_post_restore_exact_match": 0.0,
+      "summarization_rouge1": 0.9034,
+      "summarization_rouge2": 0.8422,
+      "summarization_rougeL": 0.9034,
+      "entity_restoration_rate": 0.5923,
+      "return_path_security": "Irreversible / None"
+    },
+    "presidio_full": {
+      "baseline": "presidio_full",
+      "classification_accuracy": 0.6033,
+      "qa_pre_restore_token_f1": 0.5497,
+      "qa_post_restore_token_f1": 0.5497,
+      "qa_post_restore_exact_match": 0.0,
+      "summarization_rouge1": 0.6736,
+      "summarization_rouge2": 0.5339,
+      "summarization_rougeL": 0.6736,
+      "entity_restoration_rate": 0.2923,
+      "return_path_security": "Irreversible / None"
+    },
+    "ztds_arc": {
+      "baseline": "ztds_arc",
+      "classification_accuracy": 1.0,
+      "qa_pre_restore_token_f1": 0.5514,
+      "qa_post_restore_token_f1": 1.0,
+      "qa_post_restore_exact_match": 1.0,
+      "summarization_rouge1": 1.0,
+      "summarization_rouge2": 1.0,
+      "summarization_rougeL": 1.0,
+      "entity_restoration_rate": 1.0,
+      "return_path_security": "ARC P7-P8 Attested"
+    }
+  }
+}

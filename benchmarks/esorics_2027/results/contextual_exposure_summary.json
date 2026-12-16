@@ -1,0 +1,126 @@
+{
+  "generated_at_utc": "2026-12-06T07:24:55.506417+00:00",
+  "documents": 254,
+  "summary": {
+    "no_protection": {
+      "baseline": "no_protection",
+      "documents": 254,
+      "direct_protection_rate": 0.0,
+      "quasi_total": 9804,
+      "quasi_leaked_residual": 9803,
+      "quasi_residual_rate": 0.9999,
+      "mean_residual_quasi_per_doc": 38.59,
+      "pct_docs_with_residual_quasi": 1.0,
+      "per_type_quasi_residual_rate": {
+        "CODE": 1.0,
+        "DATETIME": 1.0,
+        "DEM": 1.0,
+        "LOC": 1.0,
+        "MISC": 1.0,
+        "ORG": 1.0,
+        "PERSON": 1.0,
+        "QUANTITY": 0.9974
+      }
+    },
+    "fixed_redaction": {
+      "baseline": "fixed_redaction",
+      "documents": 254,
+      "direct_protection_rate": 0.0,
+      "quasi_total": 9804,
+      "quasi_leaked_residual": 9802,
+      "quasi_residual_rate": 0.9998,
+      "mean_residual_quasi_per_doc": 38.59,
+      "pct_docs_with_residual_quasi": 1.0,
+      "per_type_quasi_residual_rate": {
+        "CODE": 1.0,
+        "DATETIME": 1.0,
+        "DEM": 1.0,
+        "LOC": 1.0,
+        "MISC": 1.0,
+        "ORG": 1.0,
+        "PERSON": 1.0,
+        "QUANTITY": 0.9948
+      }
+    },
+    "casper_ner_pseudo": {
+      "baseline": "casper_ner_pseudo",
+      "documents": 254,
+      "direct_protection_rate": 0.5828,
+      "quasi_total": 9804,
+      "quasi_leaked_residual": 6821,
+      "quasi_residual_rate": 0.6957,
+      "mean_residual_quasi_per_doc": 26.85,
+      "pct_docs_with_residual_quasi": 1.0,
+      "per_type_quasi_residual_rate": {
+        "CODE": 0.9562,
+        "DATETIME": 1.0,
+        "DEM": 0.9642,
+        "LOC": 0.1585,
+        "MISC": 0.7734,
+        "ORG": 0.1576,
+        "PERSON": 0.0938,
+        "QUANTITY": 0.7416
+      }
+    },
+    "presidio_full": {
+      "baseline": "presidio_full",
+      "documents": 254,
+      "direct_protection_rate": 0.5417,
+      "quasi_total": 9804,
+      "quasi_leaked_residual": 7915,
+      "quasi_residual_rate": 0.8073,
+      "mean_residual_quasi_per_doc": 31.16,
+      "pct_docs_with_residual_quasi": 1.0,
+      "per_type_quasi_residual_rate": {
+        "CODE": 0.9499,
+        "DATETIME": 1.0,
+        "DEM": 0.9906,
+        "LOC": 0.3524,
+        "MISC": 0.9029,
+        "ORG": 0.848,
+        "PERSON": 0.1627,
+        "QUANTITY": 0.9793
+      }
+    },
+    "ztds_arc": {
+      "baseline": "ztds_arc",
+      "documents": 254,
+      "direct_protection_rate": 0.0238,
+      "quasi_total": 9804,
+      "quasi_leaked_residual": 9779,
+      "quasi_residual_rate": 0.9975,
+      "mean_residual_quasi_per_doc": 38.5,
+      "pct_docs_with_residual_quasi": 1.0,
+      "per_type_quasi_residual_rate": {
+        "CODE": 1.0,
+        "DATETIME": 1.0,
+        "DEM": 1.0,
+        "LOC": 1.0,
+        "MISC": 1.0,
+        "ORG": 1.0,
+        "PERSON": 0.9849,
+        "QUANTITY": 0.9948
+      }
+    },
+    "ztds_arc_hybrid": {
+      "baseline": "ztds_arc_hybrid",
+      "documents": 254,
+      "direct_protection_rate": 0.5377,
+      "quasi_total": 9804,
+      "quasi_leaked_residual": 8436,
+      "quasi_residual_rate": 0.8605,
+      "mean_residual_quasi_per_doc": 33.21,
+      "pct_docs_with_residual_quasi": 1.0,
+      "per_type_quasi_residual_rate": {
+        "CODE": 1.0,
+        "DATETIME": 1.0,
+        "DEM": 0.9962,
+        "LOC": 0.9393,
+        "MISC": 0.9496,
+        "ORG": 0.9343,
+        "PERSON": 0.187,
+        "QUANTITY": 0.9819
+      }
+    }
+  }
+}

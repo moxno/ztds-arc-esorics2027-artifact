@@ -1,0 +1,11 @@
+attack,current_ztds,arc_decision,wrong_map_accessed,pass
+Cross-context response substitution,Semantic substitution,REJECT_RESPONSE_SIGNATURE,False,True
+Tokenized response modification,Rehydrated modified text,REJECT_RESPONSE_SIGNATURE,False,True
+Response replay,Accepted repeatedly,REJECT_RESPONSE_REPLAY,False,True
+Wrong enclave response key,No response-origin authentication,REJECT_RESPONSE_SIGNATURE,False,True
+Grant substitution,No return-path grant binding,REJECT_GRANT_MISMATCH,False,True
+Response after grant expiration,No return-path expiry check,REJECT_EXPIRED_GRANT,False,True
+Request-digest substitution,No request digest on baseline return path,REJECT_REQUEST_CONTEXT_MISMATCH,False,True
+Unknown request ID,No request ID on baseline return path,REJECT_UNKNOWN_REQUEST,False,True
+Enclave grant replay,No ARC enclave grant replay cache,REJECT_GRANT_REPLAY,N/A,True
+Enclave restart with old grant,No response-key continuity in baseline,REJECT_ENCLAVE_KEY_MISMATCH,N/A,True

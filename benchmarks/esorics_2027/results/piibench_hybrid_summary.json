@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-12-06T07:24:58.131534+00:00",
+  "corpus": "benchmarks/tdsc_sota/piibench_5000/piibench_5000_eval.json",
+  "ztds_arc_hybrid": {
+    "baseline": "ztds_arc_hybrid",
+    "documents": 5000,
+    "supported_entities": 25000,
+    "supported_protected": 24550,
+    "supported_protection_rate": 0.982,
+    "all_entities": 30000,
+    "all_protected": 29277,
+    "all_protection_rate": 0.9759,
+    "full_docs_supported_rate": 0.91,
+    "full_docs_all_rate": 0.8636,
+    "median_protect_ms": 4.5152,
+    "p95_protect_ms": 5.157,
+    "authorized_restore_rate": 1.0,
+    "per_type_protection": {
+      "API_KEY": 1.0,
+      "EIN": 1.0,
+      "EMAIL": 1.0,
+      "IBAN": 1.0,
+      "IPV4": 1.0,
+      "MRN": 1.0,
+      "NAME": 1.0,
+      "PHONE": 0.95,
+      "SSN": 0.96,
+      "UNTITLED_PERSON": 0.9454
+    }
+  }
+}

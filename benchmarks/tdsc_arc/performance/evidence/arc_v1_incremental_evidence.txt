@@ -1,0 +1,49 @@
+ARC v1 Incremental Local Performance Evidence
+
+Branch:
+arc-v1-performance
+
+Git commit:
+3b8a00510b7575b28cb745eddd33b4cea5f3645d
+
+Benchmark SHA-256:
+6cf6ca1c7a70734e8bd883fbf7a0b9db0e5b66084225e52d0d917b1a818f277b  benchmarks/tdsc_arc/performance/benchmark_arc_incremental.py
+
+Day-6 AuthorizationSession SHA-256:
+6a1567abb3ab25d4bef6133d61ec490a59dd68dfcd5148d94dd2e6db81f88abb  experiments/day6-request-policy-binding/authorization_session.py
+
+ARC client SHA-256:
+9b7da4d9b2b1f4e2070a8f28d545aa3e4f3a1ad5887edddc1daaf751116211c6  testbed/arc/client_verify.py
+
+ARC enclave SHA-256:
+b1b4cddff5f19c11b1a2a2db35d54269b4a73e44d04f7d5ba9f6a3db128c37a8  testbed/arc/enclave.py
+
+=== SUMMARY ===
+size,payload_bytes,current_ztds_mean_us,current_ztds_p95_us,current_ztds_p99_us,ztds_arc_mean_us,ztds_arc_p95_us,ztds_arc_p99_us,incremental_mean_us,incremental_pct,arc_return_mean_us,arc_return_p95_us,arc_return_p99_us,request_metadata_bytes,grant_bytes,response_metadata_bytes,total_arc_metadata_bytes
+1KiB,1024,6.445700,8.709000,9.166430,643.973601,651.458050,655.125000,637.527901,9890.747,392.063206,397.000000,400.130000,114,355,184,653
+4KiB,4096,10.010690,11.583050,12.958420,656.790848,663.964250,683.504170,646.780158,6460.895,398.845210,404.129150,416.687410,114,355,184,653
+16KiB,16384,22.032994,25.961050,28.084410,697.691377,713.714250,722.211750,675.658383,3066.575,421.636101,431.752100,438.587750,115,357,186,658
+64KiB,65536,60.066413,63.252050,66.005000,844.482555,858.842300,870.421840,784.416142,1305.915,501.381559,508.965200,521.333420,117,357,188,662
+
+=== ENVIRONMENT ===
+{
+  "arc": "same Day-6 control path plus ARC request/grant/response enforcement",
+  "baseline": "Day-6 issue + authorize + ordinary rehydration",
+  "benchmark_scope": "local differential microbenchmark using real Day-6 AuthorizationSession; not live Nitro",
+  "cbor2": "unknown",
+  "cryptography": "36.0.1",
+  "day6_authorization_source": "/Users/clifordfanyuy/Documents/ztds-tifs/experiments/day6-request-policy-binding/authorization_session.py",
+  "machine": "arm64",
+  "payload_sizes": {
+    "16KiB": 16384,
+    "1KiB": 1024,
+    "4KiB": 4096,
+    "64KiB": 65536
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "return_track": "ARC enclave grant verification/execution/response signing + client response verification + rehydration",
+  "trials_per_size": 1000,
+  "warmup_per_size": 100
+}
