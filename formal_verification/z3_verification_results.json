@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T10:21:37.821861+00:00",
+  "generated_at_utc": "2026-12-17T08:08:52.873614+00:00",
   "solver": "z3-solver (Python SMT)",
   "platform": "macOS-27.2.1-arm64-arm-64bit",
   "python": "3.12.14",
@@ -15,7 +15,7 @@
       "mode": "ZTDS+ARC",
       "solver_result": "SAT",
       "verified_safe": false,
-      "verify_time_ms": 21.112,
+      "verify_time_ms": 23.585,
       "counterexample_sample": {
         "resp_req_id": "1",
         "enclave_key_current_epoch": "1",
@@ -62,7 +62,7 @@
       "mode": "ZTDS+ARC",
       "solver_result": "UNSAT",
       "verified_safe": true,
-      "verify_time_ms": 2.286,
+      "verify_time_ms": 2.346,
       "counterexample_sample": null
     },
     {
@@ -71,7 +71,7 @@
       "mode": "ZTDS+ARC",
       "solver_result": "UNSAT",
       "verified_safe": true,
-      "verify_time_ms": 3.245,
+      "verify_time_ms": 3.154,
       "counterexample_sample": null
     },
     {
@@ -80,7 +80,7 @@
       "mode": "ZTDS+ARC",
       "solver_result": "UNSAT",
       "verified_safe": true,
-      "verify_time_ms": 2.141,
+      "verify_time_ms": 2.085,
       "counterexample_sample": null
     },
     {
@@ -89,7 +89,7 @@
       "mode": "Unattested Baseline",
       "solver_result": "SAT",
       "verified_safe": false,
-      "verify_time_ms": 2.893,
+      "verify_time_ms": 2.777,
       "counterexample_sample": {
         "resp_signer_key": "1",
         "req_policy": "1",
@@ -132,7 +132,7 @@
       "mode": "ZTDS+ARC",
       "solver_result": "UNSAT",
       "verified_safe": true,
-      "verify_time_ms": 2.098,
+      "verify_time_ms": 2.27,
       "counterexample_sample": null
     },
     {
@@ -141,7 +141,7 @@
       "mode": "Unattested Baseline",
       "solver_result": "SAT",
       "verified_safe": false,
-      "verify_time_ms": 2.674,
+      "verify_time_ms": 2.822,
       "counterexample_sample": {
         "enclave_key_bound_in_grant": "1",
         "req_policy": "1",
@@ -185,7 +185,7 @@
       "mode": "ZTDS+ARC",
       "solver_result": "SAT",
       "verified_safe": false,
-      "verify_time_ms": 2.943,
+      "verify_time_ms": 2.512,
       "counterexample_sample": {
         "grant_req_id": "1",
         "req_site": "1",

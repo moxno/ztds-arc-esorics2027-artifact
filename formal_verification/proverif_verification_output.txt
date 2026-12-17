@@ -1,5 +1,5 @@
 # ProVerif Live Verification Output
-# Timestamp (UTC): 2026-12-16T10:21:37Z
+# Timestamp (UTC): 2026-12-17T08:08:52Z
 # Command: /Users/ilya/.local/bin/proverif formal_verification/ztds_arc.pv
 # Version: Proverif 2.05. Cryptographic protocol verifier, by Bruno Blanchet, Vincent Cheval, and Marc Sylvestre
 

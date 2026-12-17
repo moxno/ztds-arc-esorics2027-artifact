@@ -55,3 +55,20 @@ Mapped directly to Cliford Fanyuy's follow-up technical checks prior to freezing
    - Re-ran live **ProVerif 2.05** (`all 4 queries is true`) and **Z3 SMT** (`L0` SAT 31.92 ms, `L1`..`L4` UNSAT 2.22--3.68 ms, `L3B`/`L4B` SAT, `L5` SAT 3.47 ms), and synced Table 1 and Appendix A verbatim with `z3_verification_results.json`.
 4. **LNCS Recompilation & Manifest Refresh:**
    - Recompiled `manuscript_esorics/ZTDS_ARC_ESORICS2027_Winter.pdf` (16 pages body+Conclusion / 19 pages total including References & Appendix A; strictly within ESORICS limits; 0 undefined citations/refs) and refreshed `ARTIFACT_MANIFEST.json` and `SHA256SUMS.txt`.
+5. **Immutable Public Artifact Release & Manuscript Link Sync (`v2.0.0-esorics2027-winter`):**
+   - Published clean de-identified public artifact repository at `https://github.com/moxno/ztds-arc-esorics2027-artifact` (immutable release tag `v2.0.0-esorics2027-winter`, commit `654c9f1be41d9c90e1ab3e50bbee784f53a1da09`, unauthenticated `HTTP 200` verified) containing 152 artifact files verified standalone (`shasum -a 256 -c SHA256SUMS.txt`, Z3/ProVerif 2.05, `57/57` pytest, adversarial/continuity/policy tests).
+   - Replaced private `moxno/ztds-tifs` references in `manuscript_esorics/main.tex` and `manuscript_esorics/sections/04_prototype.tex` with the live public URL and release tag, recompiled `ZTDS_ARC_ESORICS2027_Winter.pdf`, and refreshed `ARTIFACT_MANIFEST.json` / `SHA256SUMS.txt`.
+
+---
+
+## Round-3 Editorial & Consistency Polish (Post-`75aea19`, `v2.0.1-esorics2027-winter`)
+
+Mapped directly to Cliford Fanyuy's final pre-freeze review of commit `75aea19`:
+
+1. **Abstract Trimming (`main.tex`):** Tightened the Abstract to 230--240 words while retaining all formal and empirical headline numbers (`S_RAM`, Mode 1 P5--P8, Z3/ProVerif 2.05, 1,800 cold-path Nitro trials, 417,999 ops, +0.492--0.698 ms ARC overhead, `PIIBench-5000` 30k entities, `ZTDS-DFA` 97.20%, `ZTDS-Hybrid` 97.59%, 254 TAB rulings).
+2. **NSM Device Access Description (`sections/03_protocol_formal.tex`, `formal_verification/ztds_arc.pv`):** Clarified that enclave $C_j$ queries the local Nitro Secure Module device (`/dev/nsm`) and returns $E_e$ to $V$ via the parent `virtio-vsock` channel; updated comment in `ztds_arc.pv` line 8 accordingly.
+3. **Formal P8 Grant Registration vs. Request Consumption (`sections/02_threat_model.tex`):** Explicitly separated single-use grant registration ($\text{gid}$ registered at most once per $r$ and rejected if reused across requests or replayed inside the enclave) from fail-closed client request consumption ($\neg\operatorname{Consumed}(r)$, set prior to dereferencing `map_ref`).
+4. **Count Fix in Section 5.3 (`sections/05_evaluation.tex`):** Corrected `"five"` to `"seven"` structured/titled domain identifiers (`NAME`, `EMAIL`, `MRN`, `IPV4`, `IBAN`, `API_KEY`, `EIN`).
+5. **TAB Latency Wording & Adversarial Recall Acknowledgment (`sections/05_evaluation.tex`):** Updated Section 5.2 to `"with 14.7% lower median latency"` and updated Section 5.4 to explicitly acknowledge that `ZTDS-DFA` (26.09%) and `ZTDS-Hybrid` (40.87%) remain below `Presidio-Full` (46.52%) and `Casper-Insp. NER+Pseudo` (47.83%) in aggregate adversarial detection recall without pre-scan normalization.
+6. **Precision / $F_1$ Limitation (`sections/07_limitations_conclusion.tex`):** Explicitly acknowledged that TAB/ECHR, `PIIBench-5000`, and adversarial benchmarks report entity-level recall alongside Track B/C downstream over-masking metrics rather than span-level precision/$F_1$ where exhaustive negative-span annotations or matched tokenizers are unavailable.
+7. **Public Artifact README, Z3 Timing Synchronization & `v2.0.1-esorics2027-winter`:** Synchronized the public artifact `README.md` title verbatim with `main.tex`, aligned `z3_verification_results.json`, ProVerif outputs, Table 1, and Appendix A across both repositories, and bumped the immutable artifact release tag to `v2.0.1-esorics2027-winter`.

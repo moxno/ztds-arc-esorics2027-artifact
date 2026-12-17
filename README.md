@@ -1,9 +1,9 @@
-# ZTDS+ARC: ESORICS 2027 Evaluation Artifact (`v2.0.0-esorics2027-winter`)
+# ZTDS+ARC: ESORICS 2027 Evaluation Artifact (`v2.0.1-esorics2027-winter`)
 
-Immutable open-science evaluation artifact for **"Zero-Trust Data Sanitization for Enterprise AI: Client-Side Tokenization with Hardware-Attested Confidential Execution"** (*ESORICS 2027 — Winter Cycle*).
+Immutable open-science evaluation artifact for **"Zero-Trust Data Sanitization: Client-Side Tokenization and Attested Return-Path Continuity"** (*ESORICS 2027 — Winter Cycle*).
 
 - **Authors:** Ilya Sibiryakov (First Author, ZTDS Open Standard Working Group, `ilya@ztds.ai`) and Cliford Fanyuy (Second & Corresponding Author, Dept. of EECS, University of Missouri, `cfmgd@umsystem.edu`)
-- **Pinned Release Tag:** `v2.0.0-esorics2027-winter`
+- **Pinned Release Tag:** `v2.0.1-esorics2027-winter`
 - **Reference Protocol & Standard:** `https://ztds.ai` (`draft-sibiryakov-ztds-protocol`)
 
 ## Artifact Structure
@@ -46,4 +46,4 @@ PYTHONPATH=. uv run --with cryptography --with cbor2 python3 benchmarks/tdsc_arc
 uv run --with cryptography python3 experiments/day6-request-policy-binding/test_policy_update.py
 ```
 
-Full empirical benchmark reproduction instructions (TAB/ECHR, `PIIBench-5000`, 250-case adversarial, Tracks B–C, and residual exposure) are documented in [`artifacts/REPRODUCTION_GUIDE.md`](./artifacts/REPRODUCTION_GUIDE.md).
+Full empirical benchmark reproduction instructions (TAB/ECHR, `PIIBench-5000`, 250-case adversarial, Tracks B–C, and residual exposure) are documented in [`artifacts/REPRODUCTION_GUIDE.md`](./artifacts/REPRODUCTION_GUIDE.md). Archived `formal_verification/z3_verification_results.json` timings match Table 1 and Appendix A verbatim (wall-clock solver timings vary slightly across host runs while SAT/UNSAT verdicts are deterministic).

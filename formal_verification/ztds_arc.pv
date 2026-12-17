@@ -5,7 +5,7 @@
 (* ========================================================================= *)
 
 free net : channel.          (* Untrusted network N & Gateway G *)
-free internal_nsm : channel [private]. (* Parent-to-Nitro vsock / NSM *)
+free internal_nsm : channel [private]. (* Local Nitro Secure Module /dev/nsm *)
 
 type pkey.
 type skey.
